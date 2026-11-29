@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "packageName": "com.emflo.miruro",
+  "versionCode": 42,
+  "versionName": "1.0.41",
+  "minSdk": 28,
+  "size": 678527,
+  "sha256": "20b4ce31d5986ac7f6ad25537c01536cb5e5713adb47f5efa5d3c0d6f42b753a",
+  "apkUrl": "https://github.com/emmandesu/Miruro-Android/releases/download/v1.0.41/Miruro-1.0.41.apk",
+  "notes": "# Miruro 1.0.41\n\n## App updates\n\n- Miruro checks for app updates each time it launches. Update prompts wait until you are out of fullscreen or picture in picture and video is no longer playing.\n- The update sheet matches Client Settings and shows two original chibi mascots, the new version, and its release notes.\n- **Update now** downloads the signed APK in Miruro. When it is ready, choose **Install now** and confirm in Android.\n- **Remind me later** brings the offer back on the next launch. **Skip this version** hides that release's automatic notices. You can still check or install it in Client Settings \u2192 Support \u2192 App updates.\n- The update feed uses the renamed Miruro-Android repository. Install 1.0.41 manually over 1.0.40 to switch to the new feed and keep your app data.\n\n[GitHub issue #3](https://github.com/emmandesu/Miruro-Android/issues/3)"
+}

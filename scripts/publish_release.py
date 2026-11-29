@@ -11,7 +11,8 @@ import re
 import subprocess
 import tempfile
 
-REPO = 'emmandesu/Miruro'
+REPO = 'emmandesu/Miruro-Android'
+LEGACY_REPO = 'emmandesu/Miruro'
 CERT = 'ae56813d94cc74bd7b79262808085979af1d721235db0ec8e52a4a675730799f'
 
 
@@ -43,7 +44,9 @@ def validate(folder):
         raise ValueError('Invalid version code')
     if type(meta.get('minSdk')) is not int or not 28 <= meta['minSdk'] <= 100:
         raise ValueError('Invalid minimum SDK')
-    if meta.get('apkUrl') != f'https://github.com/{REPO}/releases/download/v{version}/{filename}':
+    approved_urls = {f'https://github.com/{repo}/releases/download/v{version}/{filename}'
+                     for repo in (REPO, LEGACY_REPO)}
+    if meta.get('apkUrl') not in approved_urls:
         raise ValueError('Unapproved APK URL')
     apk = folder / filename
     digest = hashlib.sha256(apk.read_bytes()).hexdigest()
