@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "packageName": "com.emflo.miruro",
+  "versionCode": 43,
+  "versionName": "1.0.42",
+  "minSdk": 28,
+  "size": 682623,
+  "sha256": "8aedb4b6df45e74449ce9aabe982c35e7f6fad038904e585d28e8bb939df416e",
+  "apkUrl": "https://github.com/emmandesu/Miruro-Android/releases/download/v1.0.42/Miruro-1.0.42.apk",
+  "notes": "# Miruro 1.0.42\n\n- **About Miruro \u2192 Miruro on GitHub** opens the Android project repository.\n- **Diagnostics \u2192 Report an issue** opens GitHub Issues, where you can browse existing reports or file a new one.\n\n[GitHub issue #5](https://github.com/emmandesu/Miruro-Android/issues/5)"
+}
