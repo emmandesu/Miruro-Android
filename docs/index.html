@@ -14,7 +14,8 @@
   <meta property="og:image" content="https://emmandesu.github.io/Miruro-Android/assets/miruro-banner.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/miruro-logo.png" type="image/png">
-  <link rel="stylesheet" href="landing/style.css">
+  <link rel="stylesheet" href="landing/style.css?v=mascots">
+  <script src="landing/interactive.js" defer></script>
 </head>
 <body>
   <a class="skip button" href="#content">Skip to content</a>
@@ -22,6 +23,7 @@
     <div class="wrap header-inner">
       <a href="./" class="brand"><img src="assets/miruro-logo.png" width="32" height="32" alt="">Miruro <span>Android</span></a>
       <nav aria-label="Main navigation">
+        <a href="#preview">App preview</a>
         <a href="#features">Features</a>
         <a href="#install">Install</a>
         <a href="https://github.com/emmandesu/Miruro-Android" class="github">GitHub <span aria-hidden="true">↗</span></a>
@@ -40,13 +42,51 @@
         </div>
         <p class="requirements">Android 9+ <span aria-hidden="true">·</span> Android System WebView</p>
       </div>
-      <figure class="preview">
-        <div class="preview-images">
-          <img class="preview-menu" src="landing/miruro-menu.webp" width="480" height="832" alt="Miruro’s navigation menu inside the Android app">
-          <img class="preview-settings" src="landing/client-settings.webp" width="480" height="915" alt="Client Settings with search, player controls, DNS, downloads, and app updates" fetchpriority="high">
+      <div class="hero-visual">
+        <div class="mascot-stage" data-parallax>
+          <div class="mascot-scene" aria-hidden="true">
+            <div class="halo"><img src="assets/miruro-logo.png" width="64" height="64" alt=""></div>
+            <div class="constellation"><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="mascot mascot-mint"></div>
+            <div class="mascot mascot-lavender"></div>
+          </div>
         </div>
-        <figcaption>Miruro menu and Client Settings</figcaption>
-      </figure>
+        <button class="motion-button" type="button" aria-pressed="false" hidden>Effects</button>
+      </div>
+    </section>
+
+    <section id="preview" class="section" aria-labelledby="preview-title">
+      <div class="preview-heading">
+        <h2 id="preview-title">Inside the app</h2>
+        <div class="preview-tabs" role="tablist" aria-label="App screens" hidden>
+          <button type="button" id="settings-tab" role="tab" aria-selected="true" aria-controls="settings-screen">Client Settings</button>
+          <button type="button" id="menu-tab" role="tab" aria-selected="false" aria-controls="menu-screen" tabindex="-1">Miruro menu</button>
+        </div>
+      </div>
+      <div class="preview-panel" id="settings-screen">
+        <a class="preview-image" href="landing/client-settings.webp">
+          <img src="landing/client-settings.webp" width="480" height="915" loading="lazy" alt="Client Settings with search, player controls, DNS, downloads, and app updates">
+          <span>Enlarge screenshot <span aria-hidden="true">↗</span></span>
+        </a>
+        <div class="preview-copy">
+          <h3>Client Settings</h3>
+          <p>Find player controls, DNS, downloads, and app updates with the built-in search.</p>
+        </div>
+      </div>
+      <div class="preview-panel" id="menu-screen">
+        <a class="preview-image" href="landing/miruro-menu.webp">
+          <img src="landing/miruro-menu.webp" width="480" height="832" loading="lazy" alt="The Miruro navigation menu inside the Android app">
+          <span>Enlarge screenshot <span aria-hidden="true">↗</span></span>
+        </a>
+        <div class="preview-copy">
+          <h3>Miruro menu</h3>
+          <p>Browse Miruro, sign in, and return to your watch history from the website’s menu.</p>
+        </div>
+      </div>
+      <dialog class="screenshot-dialog" aria-label="App screenshot" hidden>
+        <form method="dialog"><button type="submit" autofocus>Close</button></form>
+        <img alt="">
+      </dialog>
     </section>
 
     <section id="features" class="section" aria-labelledby="feature-title">
