@@ -10,6 +10,10 @@
 </p>
 
 <p align="center">
+  <a href="https://emmandesu.github.io/Miruro-Android/"><img src="docs/assets/apk-downloads.svg" alt="Total APK downloads for Android and Android TV" width="260"></a>
+</p>
+
+<p align="center">
   <a href="#features">Features</a> ·
   <a href="#get-started">Get started</a> ·
   <a href="#player-controls">Player controls</a> ·

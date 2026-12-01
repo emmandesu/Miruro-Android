@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="43" viewBox="0 0 260 43" role="img" aria-labelledby="title">
+  <title id="title">268 total Android and Android TV APK downloads</title>
+  <rect x=".5" y=".5" width="259" height="42" rx="11" fill="#1b2a27" stroke="#36554c"/>
+  <rect x="8" y="7" width="29" height="29" rx="7" fill="#253d37" stroke="#436b60"/>
+  <path d="M22.5 13v11m-4-4 4 4 4-4m-10 7v2h12v-2" fill="none" stroke="#51e0ba" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="46" y="26" fill="#f2f5f4" font-family="Verdana, sans-serif" font-size="12" font-weight="600">Total APK downloads</text>
+  <text x="248" y="27" fill="#51e0ba" font-family="Verdana, sans-serif" font-size="16" font-weight="700" text-anchor="end">268</text>
+</svg>

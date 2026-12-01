@@ -1,0 +1,43 @@
+name: Refresh APK download badge
+
+on:
+  schedule:
+    - cron: '2-57/5 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/download-count.yml'
+      - 'scripts/update_download_badge.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: miruro-apk-download-badge
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.repository == 'emmandesu/Miruro-Android' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Count published APK downloads and refresh the badge
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          badge=docs/assets/apk-downloads.svg
+          original_sha=$(git rev-parse "HEAD:$badge")
+          gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/releases?per_page=100" > "$RUNNER_TEMP/miruro-release-pages.json"
+          python3 scripts/update_download_badge.py "$RUNNER_TEMP/miruro-release-pages.json" > "$badge"
+          if git diff --quiet -- "$badge"; then
+            exit 0
+          fi
+          gh api --method PUT "repos/$GITHUB_REPOSITORY/contents/$badge" \
+            -f branch=main -f sha="$original_sha" \
+            -f message="Refresh the APK download badge" -f content="$(base64 -w0 "$badge")" --jq '.commit.sha'
