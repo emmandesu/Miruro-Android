@@ -1,4 +1,4 @@
-name: Refresh APK download badge
+name: Refresh APK download chart
 
 on:
   schedule:
@@ -26,7 +26,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           persist-credentials: false
-      - name: Count published APK downloads and refresh the badge
+      - name: Count published APK downloads and refresh the chart
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
@@ -40,4 +40,4 @@ jobs:
           fi
           gh api --method PUT "repos/$GITHUB_REPOSITORY/contents/$badge" \
             -f branch=main -f sha="$original_sha" \
-            -f message="Refresh the APK download badge" -f content="$(base64 -w0 "$badge")" --jq '.commit.sha'
+            -f message="Refresh the APK download chart" -f content="$(base64 -w0 "$badge")" --jq '.commit.sha'

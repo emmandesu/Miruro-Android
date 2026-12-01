@@ -1,12 +1,28 @@
 (() => {
   const count = document.querySelector("[data-download-count]");
   const source = document.querySelector("[data-download-source]");
+  const chart = document.querySelector("[data-download-chart]");
   const releases = "https://api.github.com/repos/emmandesu/Miruro-Android/releases?per_page=100";
   const refreshInterval = 75_000;
   const format = new Intl.NumberFormat(document.documentElement.lang);
   let timer;
   let nextRefresh = 0;
   let refreshing = false;
+  let chartWindow = -1;
+
+  function refreshChart() {
+    const windowNumber = Math.floor(Date.now() / 300_000);
+    if (chartWindow === windowNumber) return;
+    chartWindow = windowNumber;
+
+    const image = new Image();
+    image.onload = () => {
+      if (chartWindow === windowNumber) chart.src = image.src;
+    };
+    const url = new URL(chart.closest("a").href);
+    url.searchParams.set("refresh", String(windowNumber));
+    image.src = url.href;
+  }
 
   function scheduleRefresh() {
     clearTimeout(timer);
@@ -56,6 +72,7 @@
       const value = format.format(total);
       if (count.textContent !== value) count.textContent = value;
       source.textContent = "Android & Android TV · GitHub Releases";
+      refreshChart();
     } catch {
       source.textContent = "GitHub APKs · last available total";
     } finally {

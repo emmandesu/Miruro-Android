@@ -199,6 +199,24 @@ h1 span { display: block; color: var(--mint); }
 @keyframes twinkle { 50% { opacity: .38; transform: scale(.65); } }
 
 .section { border-top: 1px solid var(--border); padding-block: 36px 42px; scroll-margin-top: 10px; }
+.downloads-section {
+  display: grid;
+  grid-template-columns: minmax(0, 680px) minmax(240px, 1fr);
+  align-items: center;
+  gap: 22px;
+}
+.download-chart a { display: block; border-radius: 17px; }
+.download-chart img { width: 100%; }
+.download-chart figcaption { margin-top: 8px; color: var(--muted); font-size: .82rem; }
+.star-support {
+  padding: clamp(17px, 3vw, 27px);
+  border: 1px solid #36554c;
+  border-radius: 15px;
+  background: linear-gradient(130deg, #1b2a27, var(--surface) 80%);
+}
+.star-support h2 { margin-bottom: 9px; font-size: clamp(1.38rem, 2.8vw, 2rem); }
+.star-support p { margin-bottom: 16px; color: var(--muted); }
+.star-support .button span { color: var(--mint); }
 h2 { margin-bottom: 19px; font-size: clamp(1.6rem, 3.6vw, 2.45rem); line-height: 1.16; letter-spacing: -.032em; }
 h3 { font-size: 1.13rem; line-height: 1.3; }
 .preview-heading {
@@ -291,7 +309,7 @@ h3 { font-size: 1.13rem; line-height: 1.3; }
 
 @media (max-width: 760px) {
   .wrap { width: calc(100% - 36px); }
-  .hero, .install-grid { grid-template-columns: 1fr; }
+  .hero, .install-grid, .downloads-section { grid-template-columns: 1fr; }
   .hero { gap: 25px; }
   .hero-visual { max-width: 540px; }
   .section { padding-block: 28px 33px; }

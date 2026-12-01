@@ -10,7 +10,12 @@
 </p>
 
 <p align="center">
-  <a href="https://emmandesu.github.io/Miruro-Android/"><img src="docs/assets/apk-downloads.svg" alt="Total APK downloads for Android and Android TV" width="260"></a>
+  <a href="https://emmandesu.github.io/Miruro-Android/#download-stats"><img src="docs/assets/apk-downloads.svg" alt="Cumulative Android and Android TV APK downloads by release date" width="680"></a><br>
+  <sub>Downloads are grouped by the date each release was published.</sub>
+</p>
+
+<p align="center">
+  <strong>Enjoying Miruro Android? <a href="https://github.com/emmandesu/Miruro-Android">Support me by giving it a star on GitHub ★</a></strong>
 </p>
 
 <p align="center">
