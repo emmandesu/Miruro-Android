@@ -91,6 +91,41 @@ h1 span { display: block; color: var(--mint); }
 .requirements { margin-top: 16px; color: var(--muted); font-size: .88rem; }
 .requirements span { padding-inline: 4px; }
 
+.download-stat {
+  display: flex;
+  width: fit-content;
+  max-width: 100%;
+  align-items: center;
+  gap: 12px;
+  margin-top: 23px;
+  padding: 10px 14px 10px 10px;
+  border: 1px solid #36554c;
+  border-radius: 12px;
+  background: linear-gradient(120deg, #1b2a27, var(--surface) 78%);
+}
+.download-stat-icon {
+  display: grid;
+  flex: none;
+  width: 38px;
+  aspect-ratio: 1;
+  place-items: center;
+  border: 1px solid #436b60;
+  border-radius: 9px;
+  background: #253d37;
+  color: var(--mint);
+  font-size: 1.25rem;
+  line-height: 1;
+}
+.download-stat-label { color: var(--text); font-size: .91rem; font-weight: 600; }
+.download-stat-label strong {
+  margin-right: 3px;
+  color: var(--mint);
+  font-size: 1.4rem;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+}
+.download-stat-source { color: var(--muted); font-size: .79rem; }
+
 .hero-visual { min-width: 0; }
 .mascot-stage {
   position: relative;
