@@ -1,17 +1,8 @@
 function setUpEffects() {
-  const button = document.querySelector(".motion-button");
   const stage = document.querySelector("[data-parallax]");
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)");
-  const storageKey = "miruro-landing-effects";
-  let choice;
   let frame = 0;
-
-  try {
-    choice = localStorage.getItem(storageKey);
-  } catch {
-    // The system preference works when storage is unavailable.
-  }
 
   function clearPosition() {
     cancelAnimationFrame(frame);
@@ -21,26 +12,14 @@ function setUpEffects() {
   }
 
   function updateMotion() {
-    const enabled = choice === "on" || (choice !== "off" && !reducedMotion.matches);
-    document.documentElement.dataset.motion = enabled ? "on" : "off";
-    button.setAttribute("aria-pressed", String(enabled));
-    if (!enabled) clearPosition();
+    document.documentElement.dataset.motion = reducedMotion.matches ? "off" : "on";
+    if (reducedMotion.matches) clearPosition();
   }
 
-  button.addEventListener("click", () => {
-    choice = button.getAttribute("aria-pressed") === "true" ? "off" : "on";
-    try {
-      localStorage.setItem(storageKey, choice);
-    } catch {
-      // The choice still applies on this page.
-    }
-    updateMotion();
-  });
   reducedMotion.addEventListener("change", updateMotion);
 
   stage.addEventListener("pointermove", event => {
-    if (event.pointerType === "touch" || !finePointer.matches ||
-        button.getAttribute("aria-pressed") !== "true" || frame) return;
+    if (event.pointerType === "touch" || !finePointer.matches || reducedMotion.matches || frame) return;
 
     const { clientX, clientY } = event;
     frame = requestAnimationFrame(() => {
@@ -56,7 +35,6 @@ function setUpEffects() {
   stage.addEventListener("pointercancel", clearPosition);
 
   updateMotion();
-  button.hidden = false;
 }
 
 function setUpAppPreview() {
