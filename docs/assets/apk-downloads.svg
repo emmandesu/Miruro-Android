@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="680" height="326" viewBox="0 0 680 326" role="img" aria-labelledby="title description">
   <title id="title">Total APK downloads by release date</title>
-  <desc id="description">268 Android and Android TV APK downloads. Cumulative totals are grouped by release publication date.</desc>
+  <desc id="description">270 Android and Android TV APK downloads. Cumulative totals are grouped by release publication date.</desc>
   <defs>
     <linearGradient id="area" x2="0" y2="1">
       <stop offset="0" stop-color="#51e0ba" stop-opacity=".54"/>
@@ -15,7 +15,7 @@
   <rect x=".5" y=".5" width="679" height="325" rx="17" fill="#192623" stroke="#36554c"/>
   <text x="24" y="34" fill="#f2f5f4" font-size="23" font-weight="700">Total APK downloads</text>
   <text x="24" y="60" fill="#c3cecb" font-size="15">Android &amp; Android TV · GitHub Releases</text>
-  <text x="650" y="44" fill="#51e0ba" font-size="31" font-weight="750" text-anchor="end">268</text>
+  <text x="650" y="44" fill="#51e0ba" font-size="31" font-weight="750" text-anchor="end">270</text>
   <path class="grid" d="M72 254.0H642"/><text class="axis" x="62" y="259.0" text-anchor="end">0</text>
   <path class="grid" d="M72 201.3H642"/><text class="axis" x="62" y="206.3" text-anchor="end">100</text>
   <path class="grid" d="M72 148.7H642"/><text class="axis" x="62" y="153.7" text-anchor="end">200</text>
@@ -25,9 +25,9 @@
   <path class="grid" d="M348.4 96V254"/><text class="axis" x="348.4" y="279" text-anchor="middle">Nov 13</text>
   <path class="grid" d="M503.8 96V254"/><text class="axis" x="503.8" y="279" text-anchor="middle">Nov 22</text>
   <path class="grid" d="M642.0 96V254"/><text class="axis" x="642.0" y="279" text-anchor="middle">Nov 30</text>
-  <path d="M72.0 234.5L89.3 225.6L106.5 199.8L158.4 194.5L175.6 187.6L210.2 178.2L227.5 166.0L279.3 140.2L572.9 123.9L590.2 120.2L624.7 117.1L642.0 112.9V254H72.0Z" fill="url(#area)"/>
-  <path d="M72.0 234.5L89.3 225.6L106.5 199.8L158.4 194.5L175.6 187.6L210.2 178.2L227.5 166.0L279.3 140.2L572.9 123.9L590.2 120.2L624.7 117.1L642.0 112.9" fill="none" stroke="#51e0ba" stroke-width="7" opacity=".13"/>
-  <path d="M72.0 234.5L89.3 225.6L106.5 199.8L158.4 194.5L175.6 187.6L210.2 178.2L227.5 166.0L279.3 140.2L572.9 123.9L590.2 120.2L624.7 117.1L642.0 112.9" fill="none" stroke="#51e0ba" stroke-width="2.75" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="642.0" cy="112.9" r="4.5" fill="#a3f5df" stroke="#1b2a27" stroke-width="1.5"/>
+  <path d="M72.0 234.5L89.3 225.6L106.5 199.8L158.4 194.5L175.6 187.6L210.2 178.2L227.5 166.0L279.3 140.2L572.9 123.9L590.2 120.2L624.7 117.1L642.0 111.8V254H72.0Z" fill="url(#area)"/>
+  <path d="M72.0 234.5L89.3 225.6L106.5 199.8L158.4 194.5L175.6 187.6L210.2 178.2L227.5 166.0L279.3 140.2L572.9 123.9L590.2 120.2L624.7 117.1L642.0 111.8" fill="none" stroke="#51e0ba" stroke-width="7" opacity=".13"/>
+  <path d="M72.0 234.5L89.3 225.6L106.5 199.8L158.4 194.5L175.6 187.6L210.2 178.2L227.5 166.0L279.3 140.2L572.9 123.9L590.2 120.2L624.7 117.1L642.0 111.8" fill="none" stroke="#51e0ba" stroke-width="2.75" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="642.0" cy="111.8" r="4.5" fill="#a3f5df" stroke="#1b2a27" stroke-width="1.5"/>
   <text class="axis" x="357" y="306" text-anchor="middle">Release date</text>
 </svg>
