@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "packageName": "com.emflo.miruro.tv",
-  "versionCode": 1,
-  "versionName": "1.0.0_tv",
+  "versionCode": 2,
+  "versionName": "1.1.0",
   "minSdk": 28,
-  "size": 629374,
-  "sha256": "add7111c2c413324380b10af18862d96466013ebc145cdf7957e5d64e3373ef4",
-  "apkUrl": "https://github.com/emmandesu/Miruro/releases/download/v1.0.0_tv/Miruro-1.0.0_tv.apk",
-  "notes": "# Miruro TV 1.0.0_tv\n\n## First Android TV edition\n- Separate TV app with landscape layout, launcher banner and clear remote focus.\n- Native navigation rail for Home, Discover, Search, History, Downloads and Client Settings.\n- D-pad navigation across site cards, menus, episode lists and text fields.\n- OK plays/pauses on the player; Left/Right seeks 10 seconds; Up opens playback tools.\n- Native playback bar with captions, settings, fullscreen and download access.\n- Fullscreen keeps the existing video. Back closes controls and returns to browsing.\n- TV keyboard support, first-use remote guide and browser Back/forward restoration.\n- Existing custom DNS, popup protection, sign-in windows, diagnostics and download queue.\n- Independent TV update channel; installs alongside the phone version.\n\nRequires Android TV/Google TV with Android 9+ and an up-to-date Android System WebView. Downloads need a compatible TV file picker/storage provider. Physical Xiaomi TV/remote and live service testing remain pending."
+  "size": 822294,
+  "sha256": "d7e78ffd88f4d5de14c84622b279800a3814851688917d9f28a4073bf3566ec3",
+  "apkUrl": "https://github.com/emmandesu/Miruro-Android/releases/download/v1.1.0_tv/Miruro-1.1.0_tv.apk",
+  "notes": "## Miruro TV 1.1.0\n\n- Added the Santa-hat launcher icon and a winter startup screen.\n- Playback attempts to recover after the connection returns. Press Up and choose Retry if a stream stays stalled. The player restores the episode position when possible.\n- The playback controls show a compact episode title. The TV navigation rail, remote playback shortcuts, and fullscreen controls are available throughout the app.\n- Fixed the AniList sign-in return flow so successful sign-ins bring you back to Miruro.\n- Added AdGuard (default), Cloudflare, and System DNS for browsing and native transfers. Existing System DNS and AdGuard choices carry forward. NextDNS selections move to AdGuard.\n- App updates check on launch with Update now, Remind me later, and Skip this version. Client Settings has Back navigation and GitHub links in About and Diagnostics.\n\n### Installing from TV 1.0.0\n\nDownload this TV APK and install it over the existing Miruro TV app to keep its data. This one-time manual update moves the TV app to the renamed GitHub repository. Later TV releases use the in-app TV update channel.\n\n[GitHub issue #7](https://github.com/emmandesu/Miruro-Android/issues/7)"
 }
