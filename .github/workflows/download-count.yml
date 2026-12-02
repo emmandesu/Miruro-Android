@@ -4,11 +4,16 @@ on:
   schedule:
     - cron: '2-57/5 * * * *'
   workflow_dispatch:
+  workflow_run:
+    workflows: [Publish signed Miruro release, Publish signed Miruro TV release]
+    types: [completed]
+    branches: [main]
   push:
     branches: [main]
     paths:
       - '.github/workflows/download-count.yml'
-      - 'scripts/update_download_badge.py'
+      - 'scripts/update_download_chart.mjs'
+      - 'docs/landing/download-chart.mjs'
 
 permissions:
   contents: write
@@ -19,7 +24,10 @@ concurrency:
 
 jobs:
   update:
-    if: github.repository == 'emmandesu/Miruro-Android' && github.ref == 'refs/heads/main'
+    if: >-
+      github.repository == 'emmandesu/Miruro-Android' &&
+      github.ref == 'refs/heads/main' &&
+      (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
@@ -34,7 +42,7 @@ jobs:
           badge=docs/assets/apk-downloads.svg
           original_sha=$(git rev-parse "HEAD:$badge")
           gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/releases?per_page=100" > "$RUNNER_TEMP/miruro-release-pages.json"
-          python3 scripts/update_download_badge.py "$RUNNER_TEMP/miruro-release-pages.json" > "$badge"
+          node scripts/update_download_chart.mjs "$RUNNER_TEMP/miruro-release-pages.json" > "$badge"
           if git diff --quiet -- "$badge"; then
             exit 0
           fi

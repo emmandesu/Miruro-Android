@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://emmandesu.github.io/Miruro-Android/#download-stats"><img src="docs/assets/apk-downloads.svg" alt="Cumulative Android and Android TV APK downloads by release date" width="680"></a><br>
-  <sub>Downloads are grouped by the date each release was published.</sub>
+  <sub>Downloads are grouped by release date. <a href="https://emmandesu.github.io/Miruro-Android/#download-stats">See the live chart</a>.</sub>
 </p>
 
 <p align="center">
