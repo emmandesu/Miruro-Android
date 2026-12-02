@@ -3,12 +3,12 @@
 ![Miruro TV](assets/miruro-tv-banner.png)
 
 Created by Emmanuel Flores. An unofficial Android TV / Google TV client for
-https://miruro.cx/, based on the maintained Miruro 1.0.31 client. This is a
+https://miruro.cx/, based on the Miruro Android 1.0.43 client. This is a
 separate TV application, with its own data and update channel.
 
 - Application: **Miruro TV**
 - Package: `com.emflo.miruro.tv`
-- Version: `1.0.0_tv` · versionCode **1**
+- Version: `1.1.0` · versionCode **2**
 - Minimum: **Android TV / Google TV with Android 9 / API 28**
 - Compile / target: **Android 16 / API 36**
 - Android System WebView must be installed, enabled and current. No browser
@@ -20,7 +20,7 @@ separate TV application, with its own data and update channel.
 A native navigation rail offers Home, Discover, Search, History, Downloads,
 Client Settings and Remote guide. Controls have a strong lavender focus state,
 large tap/focus targets and scrolling support. The TV launcher has a dedicated
-320×180 banner, 320×320 icon, Leanback launcher entry and landscape layout.
+320×180 banner, holiday launcher icon, Leanback launcher entry and landscape layout.
 Touchscreens are explicitly optional. The app keeps sensible TV safe margins
 and removes them during fullscreen playback.
 
@@ -34,8 +34,10 @@ and removes them during fullscreen playback.
 | Home / volume / microphone | Handled by Android | Handled by Android |
 
 The player control bar includes rewind, play/pause, forward, captions, player
-settings, fullscreen and download. It fades during playback; paused controls
-remain available. Search and login use the television's own keyboard. Bluetooth
+settings, fullscreen, and download. It shows the current episode title. If the
+stream stalls, press Up to focus Retry. Miruro first attempts recovery in the
+player and restores the previous playback position where the provider supports
+seeking. The controls fade while playing and stay available when paused. Search and login use the television's own keyboard. Bluetooth
 and USB keyboards can also type normally. Xiaomi's standard Android TV D-pad
 remote uses the same supported key codes; optional media and gamepad A keys are
 handled too.
@@ -52,10 +54,14 @@ Fullscreen expands the existing player with scoped layout styles and native
 TV chrome; it does not create another stream, player, activity or decoder.
 Existing provider fullscreen callbacks are supported as well.
 
-## Existing Miruro features
+## Client features
 
-Selected NextDNS (ac7389), AdGuard or System DNS also applies to supported native
-transfers. Popup filtering, AniList/community sign-in windows, downloads with
+AdGuard is the default DNS provider. Cloudflare and System DNS are also
+available. These choices apply to browsing, app updates, and supported native
+transfers. Existing AdGuard and System DNS settings carry forward. A saved
+NextDNS setting moves to AdGuard. The app includes the holiday startup screen,
+the AniList return fix, Back navigation in Client Settings, a GitHub link in
+About, and a Report an issue link in Diagnostics. Popup filtering, AniList/community sign-in windows, downloads with
 queue/progress/cancel/Open with, notifications, licenses and opt-in diagnostics
 are retained. Touch lock, rotation lock and the phone brightness overlay are
 not shown in the TV player. Normal screen-awake behavior follows playback.
@@ -69,17 +75,26 @@ Miruro and its providers. No content is hosted by this client.
 
 ## Install and update
 
-Sideload **Miruro-1.0.0_tv.apk** on the TV. Allow installation for the app you use
+Sideload **[Miruro-1.1.0_tv.apk](https://github.com/emmandesu/Miruro-Android/releases/download/v1.1.0_tv/Miruro-1.1.0_tv.apk)** on the TV. Allow installation for the app you use
 to open that file if Android asks. It appears in the TV launcher as Miruro TV.
 The phone app can remain installed; the two packages do not replace each other
 or share sign-in, download history or preferences.
 
-Later releases use **Client Settings → Support → App updates**. The fixed feed
-is `https://raw.githubusercontent.com/emmandesu/Miruro/main/tv/update.json`.
+Upgrading from TV 1.0.0 requires this one-time manual install because it points
+to the old repository and expects the legacy TV version name. Install over the
+existing TV app to retain its data. The same package and signing certificate
+are used.
+
+This version checks on launch and offers Update now, Remind me later, and Skip
+this version. To check manually, open **Client Settings → Support → App
+updates**. The feed is
+`https://raw.githubusercontent.com/emmandesu/Miruro-Android/main/tv/update.json`.
+The TV GitHub tag and APK keep the `_tv` suffix.
 Only TV-tagged APK URLs, the exact TV package, newer version codes, matching
 checksums and the installed signing identity are accepted. Android still asks
 for installation approval. TV releases do not advance the phone update feed
 or replace the repository's latest phone release.
+
 
 ## Verification limits
 
@@ -89,11 +104,8 @@ key/origin/command policy, actual native-controller bytecode with Android input
 and scheduling doubles, and the actual DOM observer with jsdom. The inherited
 client regressions also pass.
 
-These automated checks are not an Android TV hardware certification. A physical
-Xiaomi TV/TV Box, remote reconnection, vendor WebView, IME, live OAuth/provider
-login, captions, hardware decoding, file picker and sideload-update flow still
-need real-TV confirmation. No claim is made that every TV or streaming provider
-was tested.
+Physical TV testing is pending for the remote, vendor WebView, live AniList
+login, provider playback, captions, file picker, and in-place sideload.
 
 This is an independent companion, not affiliated with Miruro or AniList.
-Branding belongs to its owners. See THIRD-PARTY-NOTICES.md and in-app credits.
+Branding belongs to its owners. See the in-app Licenses & credits page.

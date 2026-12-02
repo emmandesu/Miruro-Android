@@ -11,7 +11,7 @@ import re
 import subprocess
 import tempfile
 
-REPO = 'emmandesu/Miruro'
+REPO = 'emmandesu/Miruro-Android'
 CERT = 'ae56813d94cc74bd7b79262808085979af1d721235db0ec8e52a4a675730799f'
 
 
@@ -34,16 +34,20 @@ def optional_api(endpoint):
 def validate(folder):
     meta = json.loads((folder / 'update.json').read_text())
     version = meta.get('versionName', '')
-    if not re.fullmatch(r'[0-9]{1,5}\.[0-9]{1,5}\.[0-9]{1,5}_tv', version):
+    if not re.fullmatch(r'[0-9]{1,5}\.[0-9]{1,5}\.[0-9]{1,5}(?:_tv)?', version):
         raise ValueError('Invalid release version')
-    filename = f'Miruro-{version}.apk'
-    if folder.name != f'v{version}' or meta.get('schema') != 1 or meta.get('packageName') != 'com.emflo.miruro.tv':
+    tag = f"v{version.removesuffix('_tv')}_tv"
+    filename = f'Miruro-{tag[1:]}.apk'
+    if folder.name != tag or meta.get('schema') != 1 or meta.get('packageName') != 'com.emflo.miruro.tv':
         raise ValueError('Unexpected release identity')
     if type(meta.get('versionCode')) is not int or not 1 <= meta['versionCode'] <= 2147483647:
         raise ValueError('Invalid version code')
     if type(meta.get('minSdk')) is not int or not 28 <= meta['minSdk'] <= 100:
         raise ValueError('Invalid minimum SDK')
-    if meta.get('apkUrl') != f'https://github.com/{REPO}/releases/download/v{version}/{filename}':
+    approved = {f'https://github.com/{REPO}/releases/download/{tag}/{filename}'}
+    if version.endswith('_tv'):
+        approved.add(f'https://github.com/emmandesu/Miruro/releases/download/{tag}/{filename}')
+    if meta.get('apkUrl') not in approved:
         raise ValueError('Unapproved APK URL')
     apk = folder / filename
     digest = hashlib.sha256(apk.read_bytes()).hexdigest()
@@ -84,7 +88,7 @@ def publish(root):
     verify_signature(apk)
     folder = apk.parent
     version = meta['versionName']
-    tag = f'v{version}'
+    tag = folder.name
     pointer = optional_api(f'repos/{REPO}/contents/tv/update.json?ref=main')
     if pointer:
         previous = json.loads(base64.b64decode(pointer['content']))
