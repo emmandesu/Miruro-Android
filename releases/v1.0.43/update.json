@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "packageName": "com.emflo.miruro",
+  "versionCode": 44,
+  "versionName": "1.0.43",
+  "minSdk": 28,
+  "size": 789294,
+  "sha256": "ddb1a7faee0a6cc72c4d6b252ea0902c7bc7027d093ee4a508c35f080028798f",
+  "apkUrl": "https://github.com/emmandesu/Miruro-Android/releases/download/v1.0.43/Miruro-1.0.43.apk",
+  "notes": "# Miruro 1.0.43\n\n- Updated the Android phone launcher icon with the holiday Miruro cat artwork, including Android themed icons.\n- Added an evergreen startup screen with gentle snowfall and a holiday greeting. Snowfall follows Android\u2019s animation settings.\n\n[GitHub issue #6](https://github.com/emmandesu/Miruro-Android/issues/6)"
+}
