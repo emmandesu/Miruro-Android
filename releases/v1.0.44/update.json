@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "packageName": "com.emflo.miruro",
+  "versionCode": 45,
+  "versionName": "1.0.44",
+  "minSdk": 28,
+  "size": 797557,
+  "sha256": "501c7865181c2bfd9881bb0de5ca0cbde03a8182096950f77f7d26b3b4439d3c",
+  "apkUrl": "https://github.com/emmandesu/Miruro-Android/releases/download/v1.0.44/Miruro-1.0.44.apk",
+  "notes": "## Miruro 1.0.44\n\n- Open Android's document picker from Miruro's Data management screen to import AniList JSON, MyAnimeList XML, or a Miruro backup. Miruro previews the import before you confirm it.\n- Save Miruro backups, AniList JSON, and MyAnimeList XML through Android's Save dialog. Supports JSON and XML files up to 20 MiB.\n- Open MyAnimeList authorization from Connected accounts and let Miruro handle the return and manual sync.\n- Open email verification and password reset links as one-time actions when Android opens the link in Miruro.\n\n[GitHub issue #8](https://github.com/emmandesu/Miruro-Android/issues/8)"
+}
