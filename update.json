@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "packageName": "com.emflo.miruro",
-  "versionCode": 44,
-  "versionName": "1.0.43",
+  "versionCode": 45,
+  "versionName": "1.0.44",
   "minSdk": 28,
-  "size": 789294,
-  "sha256": "ddb1a7faee0a6cc72c4d6b252ea0902c7bc7027d093ee4a508c35f080028798f",
-  "apkUrl": "https://github.com/emmandesu/Miruro-Android/releases/download/v1.0.43/Miruro-1.0.43.apk",
-  "notes": "# Miruro 1.0.43\n\n- Updated the Android phone launcher icon with the holiday Miruro cat artwork, including Android themed icons.\n- Added an evergreen startup screen with gentle snowfall and a holiday greeting. Snowfall follows Android\u2019s animation settings.\n\n[GitHub issue #6](https://github.com/emmandesu/Miruro-Android/issues/6)"
+  "size": 797557,
+  "sha256": "501c7865181c2bfd9881bb0de5ca0cbde03a8182096950f77f7d26b3b4439d3c",
+  "apkUrl": "https://github.com/emmandesu/Miruro-Android/releases/download/v1.0.44/Miruro-1.0.44.apk",
+  "notes": "## Miruro 1.0.44\n\n- Open Android's document picker from Miruro's Data management screen to import AniList JSON, MyAnimeList XML, or a Miruro backup. Miruro previews the import before you confirm it.\n- Save Miruro backups, AniList JSON, and MyAnimeList XML through Android's Save dialog. Supports JSON and XML files up to 20 MiB.\n- Open MyAnimeList authorization from Connected accounts and let Miruro handle the return and manual sync.\n- Open email verification and password reset links as one-time actions when Android opens the link in Miruro.\n\n[GitHub issue #8](https://github.com/emmandesu/Miruro-Android/issues/8)"
 }
