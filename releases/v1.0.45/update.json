@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "packageName": "com.emflo.miruro",
+  "versionCode": 46,
+  "versionName": "1.0.45",
+  "minSdk": 28,
+  "size": 801718,
+  "sha256": "8c2ff7fe5b53c977f003a73a9c0fb0b4da32201b274a9b51534c01883b066687",
+  "apkUrl": "https://github.com/emmandesu/Miruro-Android/releases/download/v1.0.45/Miruro-1.0.45.apk",
+  "notes": "## Miruro Android 1.0.45\n\n- Import and export Miruro JSON, AniList JSON, and MyAnimeList XML from Data management on the official miruro.cx, miruro.tv, miruro.to, and miruro.bz domains.\n- Remove incomplete backups when saving fails. If the storage provider refuses deletion, Miruro tells you to remove the incomplete file.\n- Press Android Back to dismiss the website's What's new dialog before navigating back in the app.\n\n[GitHub issue #9](https://github.com/emmandesu/Miruro-Android/issues/9)\n[GitHub issue #10](https://github.com/emmandesu/Miruro-Android/issues/10)\n[GitHub issue #11](https://github.com/emmandesu/Miruro-Android/issues/11)"
+}
