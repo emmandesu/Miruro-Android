@@ -103,3 +103,28 @@ if (hasTotal) showStatus("Last available total");
 document.addEventListener("visibilitychange", scheduleRefresh);
 window.addEventListener("pageshow", scheduleRefresh);
 scheduleRefresh();
+
+async function setUpApkLink(link) {
+  const tv = link.dataset.downloadChannel === "tv";
+  const feed = tv ? "tv/update.json" : "update.json";
+  const packageName = tv ? "com.emflo.miruro.tv" : "com.emflo.miruro";
+  const suffix = tv ? "_tv" : "";
+
+  try {
+    const response = await fetch(`https://raw.githubusercontent.com/emmandesu/Miruro-Android/main/${feed}`, {
+      cache: "no-cache",
+      signal: AbortSignal.timeout?.(8_000),
+    });
+    if (!response.ok) return;
+
+    const release = await response.json();
+    if (release.packageName !== packageName || !/^\d+\.\d+\.\d+$/.test(release.versionName)) return;
+    const version = release.versionName + suffix;
+    const expectedUrl = `https://github.com/emmandesu/Miruro-Android/releases/download/v${version}/Miruro-${version}.apk`;
+    if (release.apkUrl === expectedUrl) link.href = expectedUrl;
+  } catch {
+    // The original release link remains usable without the update feed.
+  }
+}
+
+document.querySelectorAll("[data-download-channel]").forEach(setUpApkLink);
