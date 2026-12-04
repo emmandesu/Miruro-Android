@@ -1,74 +1,40 @@
-function setUpEffects() {
-  const stage = document.querySelector("[data-parallax]");
-  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-  const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)");
-  let frame = 0;
+function setUpTabs(tabList) {
+  const tabs = [...tabList.querySelectorAll("button")];
+  const panels = tabs.map(tab => document.getElementById(tab.getAttribute("aria-controls")));
+  tabList.setAttribute("role", "tablist");
 
-  function clearPosition() {
-    cancelAnimationFrame(frame);
-    frame = 0;
-    stage.style.removeProperty("--shift-x");
-    stage.style.removeProperty("--shift-y");
-  }
-
-  function updateMotion() {
-    document.documentElement.dataset.motion = reducedMotion.matches ? "off" : "on";
-    if (reducedMotion.matches) clearPosition();
-  }
-
-  reducedMotion.addEventListener("change", updateMotion);
-
-  stage.addEventListener("pointermove", event => {
-    if (event.pointerType === "touch" || !finePointer.matches || reducedMotion.matches || frame) return;
-
-    const { clientX, clientY } = event;
-    frame = requestAnimationFrame(() => {
-      const bounds = stage.getBoundingClientRect();
-      const x = ((clientX - bounds.left) / bounds.width - .5) * 16;
-      const y = ((clientY - bounds.top) / bounds.height - .5) * 12;
-      stage.style.setProperty("--shift-x", `${x}px`);
-      stage.style.setProperty("--shift-y", `${y}px`);
-      frame = 0;
-    });
-  });
-  stage.addEventListener("pointerleave", clearPosition);
-  stage.addEventListener("pointercancel", clearPosition);
-
-  updateMotion();
-}
-
-function setUpAppPreview() {
-  const tabList = document.querySelector(".preview-tabs");
-  const tabs = [...tabList.querySelectorAll("[role=tab]")];
-
-  function showPanel(selected) {
-    for (const tab of tabs) {
-      const active = tab === selected;
+  function showPanel(selectedIndex) {
+    for (const [index, tab] of tabs.entries()) {
+      const active = index === selectedIndex;
       tab.tabIndex = active ? 0 : -1;
       tab.setAttribute("aria-selected", String(active));
-      document.getElementById(tab.getAttribute("aria-controls")).hidden = !active;
+      panels[index].hidden = !active;
     }
   }
 
   for (const [index, tab] of tabs.entries()) {
-    const panel = document.getElementById(tab.getAttribute("aria-controls"));
-    panel.setAttribute("role", "tabpanel");
-    panel.setAttribute("aria-labelledby", tab.id);
-    tab.addEventListener("click", () => showPanel(tab));
+    tab.setAttribute("role", "tab");
+    panels[index].setAttribute("role", "tabpanel");
+    panels[index].setAttribute("aria-labelledby", tab.id);
+
+    tab.addEventListener("click", () => showPanel(index));
     tab.addEventListener("keydown", event => {
-      const previous = (index + tabs.length - 1) % tabs.length;
-      const next = (index + 1) % tabs.length;
-      const targets = { ArrowLeft: previous, ArrowRight: next, Home: 0, End: tabs.length - 1 };
+      const targets = {
+        ArrowLeft: (index + tabs.length - 1) % tabs.length,
+        ArrowRight: (index + 1) % tabs.length,
+        Home: 0,
+        End: tabs.length - 1,
+      };
       if (!Object.hasOwn(targets, event.key)) return;
 
       event.preventDefault();
-      const selected = tabs[targets[event.key]];
+      const selected = targets[event.key];
       showPanel(selected);
-      selected.focus();
+      tabs[selected].focus();
     });
   }
 
-  showPanel(tabs[0]);
+  showPanel(0);
   tabList.hidden = false;
 }
 
@@ -76,30 +42,25 @@ function setUpScreenshotDialog() {
   const dialog = document.querySelector(".screenshot-dialog");
   if (typeof dialog.showModal !== "function") return;
 
+  const title = dialog.querySelector("h2");
   const screenshot = dialog.querySelector("img");
   let opener;
+
   for (const link of document.querySelectorAll(".preview-image")) {
     link.addEventListener("click", event => {
       if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
 
       event.preventDefault();
       opener = link;
+      title.textContent = document.getElementById(link.closest("figure").getAttribute("aria-labelledby")).textContent;
       screenshot.alt = link.querySelector("img").alt;
       screenshot.src = link.href;
-      dialog.hidden = false;
       dialog.showModal();
     });
   }
 
-  dialog.addEventListener("click", event => {
-    if (event.target === dialog) dialog.close();
-  });
-  dialog.addEventListener("close", () => {
-    dialog.hidden = true;
-    opener?.focus();
-  });
+  dialog.addEventListener("close", () => opener?.focus());
 }
 
-setUpEffects();
-setUpAppPreview();
+document.querySelectorAll("[data-tabs]").forEach(setUpTabs);
 setUpScreenshotDialog();

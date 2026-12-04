@@ -1,40 +1,50 @@
-import { renderDownloadChart } from "./download-chart.mjs";
-
 const count = document.querySelector("[data-download-count]");
-const source = document.querySelector("[data-download-source]");
-const chart = document.querySelector("[data-download-chart]");
-const chartLink = chart.closest("a");
-const snapshot = chart.getAttribute("src");
+const status = document.querySelector("[data-download-status]");
 const releases = "https://api.github.com/repos/emmandesu/Miruro-Android/releases?per_page=100";
+const cacheKey = "miruro-android-release-downloads";
 const refreshInterval = 75_000;
 const format = new Intl.NumberFormat(document.documentElement.lang);
 let timer;
 let nextRefresh = 0;
 let refreshing = false;
-let chartUrl;
-let lastLiveChart;
+let hasTotal = false;
 
-function showChart(svg, total) {
-  const url = URL.createObjectURL(new Blob([svg], { type: "image/svg+xml" }));
-  chart.src = url;
-  chart.alt = `${format.format(total)} Android and Android TV APK downloads grouped by release date`;
-  chartLink.href = url;
-  const formattedTotal = format.format(total);
-  if (count.textContent !== formattedTotal) count.textContent = formattedTotal;
-  if (chartUrl) URL.revokeObjectURL(chartUrl);
-  chartUrl = url;
+function showTotal(total) {
+  count.textContent = format.format(total);
+  hasTotal = true;
 }
 
-async function showSavedChart() {
-  if (chartUrl) return;
-  const response = await fetch(snapshot, { signal: AbortSignal.timeout?.(5_000) });
-  if (!response.ok) return;
-  const svg = await response.text();
-  const root = new DOMParser().parseFromString(svg, "image/svg+xml").documentElement;
-  const savedTotal = root.getAttribute("data-total");
-  if (root.localName === "svg" && /^\d+$/.test(savedTotal ?? "") && Number.isSafeInteger(Number(savedTotal))) {
-    showChart(svg, Number(savedTotal));
+function showStatus(message) {
+  status.textContent = message;
+  status.hidden = !message;
+}
+
+function showCachedTotal() {
+  try {
+    const saved = localStorage.getItem(cacheKey);
+    if (saved !== null && /^\d+$/.test(saved) && Number.isSafeInteger(Number(saved))) {
+      showTotal(Number(saved));
+    }
+  } catch {
+    // Live totals still work if the browser disables storage.
   }
+}
+
+function countApks(releaseList) {
+  if (!Array.isArray(releaseList)) throw new Error("Invalid GitHub release list");
+
+  let total = 0;
+  for (const release of releaseList) {
+    if (release.draft) continue;
+    for (const asset of release.assets) {
+      if (!asset.name.toLowerCase().endsWith(".apk")) continue;
+      if (!Number.isSafeInteger(asset.download_count) || asset.download_count < 0) {
+        throw new Error("Invalid APK download count");
+      }
+      total += asset.download_count;
+    }
+  }
+  return total;
 }
 
 function scheduleRefresh() {
@@ -47,9 +57,9 @@ function scheduleRefresh() {
 async function refresh() {
   if (document.hidden || refreshing) return;
   refreshing = true;
-  const pages = [];
-  let retryAt = 0;
   let requests = 0;
+  let retryAt = 0;
+  let total = 0;
 
   try {
     let hasNextPage = true;
@@ -61,30 +71,35 @@ async function refresh() {
       });
       if (response.status === 403 || response.status === 429) {
         const retryAfter = Number(response.headers.get("Retry-After")) * 1000;
-        const reset = Number(response.headers.get("X-RateLimit-Reset")) * 1000;
-        retryAt = response.headers.get("X-RateLimit-Remaining") === "0" ? reset || 0 : 0;
-        retryAt = Math.max(retryAt, Date.now() + (retryAfter || 300_000));
+        retryAt = Date.now() + (retryAfter || 300_000);
+        if (response.headers.get("X-RateLimit-Remaining") === "0") {
+          const reset = Number(response.headers.get("X-RateLimit-Reset")) * 1000;
+          retryAt = Math.max(retryAt, reset || 0);
+        }
       }
       if (!response.ok) throw new Error(`GitHub releases returned ${response.status}`);
-      pages.push(await response.json());
+      total += countApks(await response.json());
       hasNextPage = /\brel="next"/.test(response.headers.get("Link") ?? "");
     }
 
-    const { svg, total } = renderDownloadChart(pages);
-    if (!chartUrl || lastLiveChart !== svg) showChart(svg, total);
-    lastLiveChart = svg;
-    source.textContent = "Android & Android TV · GitHub Releases";
+    showTotal(total);
+    showStatus("");
+    try {
+      localStorage.setItem(cacheKey, String(total));
+    } catch {
+      // Caching is optional.
+    }
   } catch {
-    await showSavedChart().catch(() => {});
-    source.textContent = chartUrl ? "GitHub APKs · last available total" : "GitHub download total unavailable";
+    showStatus(hasTotal ? "Last available total" : "Download total temporarily unavailable");
   } finally {
     refreshing = false;
-    // Allow for pagination while staying within GitHub's public API budget.
     nextRefresh = Math.max(retryAt, Date.now() + refreshInterval * Math.max(requests, 1));
     scheduleRefresh();
   }
 }
 
+showCachedTotal();
+if (hasTotal) showStatus("Last available total");
 document.addEventListener("visibilitychange", scheduleRefresh);
 window.addEventListener("pageshow", scheduleRefresh);
 scheduleRefresh();
