@@ -22,7 +22,7 @@ a { color: var(--accent); text-underline-offset: .24em; }
 a:hover { color: var(--accent-hover); }
 button { font: inherit; }
 :where(a, button, summary):focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
-:where(#content, #preview, #about, #features, #install, #download-stats) { scroll-margin-top: 1.5rem; }
+:where(#content, #preview, #about, #features, #screenshots, #install, #download-stats) { scroll-margin-top: 1.5rem; }
 
 .wrap { width: min(73rem, calc(100% - 4rem)); margin-inline: auto; }
 
@@ -141,7 +141,7 @@ h1 span, .about h2 span { color: var(--accent); }
 .requirements { margin-top: .75rem; color: var(--muted); font-size: .9rem; }
 
 .preview { min-width: 0; }
-.phone-stack { position: relative; aspect-ratio: 1.025; }
+.phone-stack { position: relative; aspect-ratio: 1; }
 .phone-shot {
   position: absolute;
   overflow: hidden;
@@ -155,8 +155,8 @@ h1 span, .about h2 span { color: var(--accent); }
 
 .phone-shot img { width: 100%; height: auto; border-radius: clamp(.8rem, 2.6vw, 1.62rem); }
 .phone-shot:hover, .phone-shot:focus-visible { border-color: var(--accent); transform: translateY(-.36rem); }
-.phone-front { z-index: 2; width: 56%; inset: 0 6% auto auto; }
-.phone-back { z-index: 1; width: 48%; inset: 9% auto auto 5%; border-color: #53615d; }
+.phone-front { z-index: 2; width: 46%; inset: 0 11% auto auto; }
+.phone-back { z-index: 1; width: 43%; inset: 8% auto auto 10%; border-color: #53615d; }
 .phone-back:focus-visible { z-index: 3; }
 .preview-caption { position: relative; z-index: 3; margin-top: 1rem; text-align: center; color: var(--muted); font-size: .86rem; }
 
@@ -165,7 +165,6 @@ h1 span, .about h2 span { color: var(--accent); }
 .section p { color: var(--muted); }
 .about { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .91fr); align-items: center; gap: clamp(1.7rem, 6.7vw, 6rem); }
 .about p { margin-top: .9rem; }
-.about .text-link { display: inline-block; margin-top: 1.15rem; }
 .text-link { font-weight: 650; }
 
 .about-art {
@@ -214,6 +213,35 @@ h1 span, .about h2 span { color: var(--accent); }
   background: var(--accent);
 }
 .features p { margin-top: .55rem; }
+
+.gallery { padding-bottom: 0; }
+.gallery h2 { text-align: center; }
+
+.screenshot-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(.75rem, 2vw, 1.35rem);
+  margin: clamp(1.5rem, 4vw, 2.5rem) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.gallery-shot {
+  display: block;
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+  transition: border-color 150ms ease, color 150ms ease;
+}
+
+.gallery-shot:hover { border-color: var(--accent); color: var(--accent-hover); }
+.gallery-shot img { width: 100%; height: auto; aspect-ratio: 10 / 16; object-fit: cover; object-position: top; }
+.gallery-shot .sheet-shot { object-position: bottom; }
+.gallery-shot span { display: block; padding: .72rem .85rem; font-weight: 650; font-size: .92rem; }
 
 .section-heading p { max-width: 35rem; margin: .7rem auto 0; }
 .device-cards {
@@ -304,12 +332,13 @@ summary:hover { color: var(--accent-hover); }
   .hero::before { background-position: top center; background-size: auto, auto 15rem; }
   .preview { width: min(100%, 27rem); justify-self: center; }
   .about-art { grid-row: 2; }
-  .features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .features, .screenshot-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 31rem) {
   .wrap { width: calc(100% - 2rem); }
   .header-inner { align-items: flex-start; flex-direction: column; gap: .35rem; }
+  .header-inner nav { gap: .3rem .8rem; }
   .header-inner nav a { min-height: 2.75rem; display: inline-flex; align-items: center; }
   .support { flex-direction: column; align-items: flex-start; }
   .about-art { min-height: 11rem; }
