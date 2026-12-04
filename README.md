@@ -29,6 +29,12 @@
 
 **Android 9+** · **Targets Android 16 / API 36** · **Android System WebView required** · **Created by Emmanuel Flores**
 
+> [!NOTE]
+> **Why updates may be frequent**
+>
+> The Miruro website changes often, so app updates may arrive close together. I aim to fix compatibility issues quickly and support new site features as they roll out. See the [release notes](https://github.com/emmandesu/Miruro-Android/releases) for what changed in each version.
+
+
 ## Features
 
 <p align="center">
