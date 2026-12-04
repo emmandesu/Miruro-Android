@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "packageName": "com.emflo.miruro",
-  "versionCode": 46,
-  "versionName": "1.0.45",
+  "versionCode": 47,
+  "versionName": "1.0.46",
   "minSdk": 28,
   "size": 801718,
-  "sha256": "8c2ff7fe5b53c977f003a73a9c0fb0b4da32201b274a9b51534c01883b066687",
-  "apkUrl": "https://github.com/emmandesu/Miruro-Android/releases/download/v1.0.45/Miruro-1.0.45.apk",
-  "notes": "## Miruro Android 1.0.45\n\n- Import and export Miruro JSON, AniList JSON, and MyAnimeList XML from Data management on the official miruro.cx, miruro.tv, miruro.to, and miruro.bz domains.\n- Remove incomplete backups when saving fails. If the storage provider refuses deletion, Miruro tells you to remove the incomplete file.\n- Press Android Back to dismiss the website's What's new dialog before navigating back in the app.\n\n[GitHub issue #9](https://github.com/emmandesu/Miruro-Android/issues/9)\n[GitHub issue #10](https://github.com/emmandesu/Miruro-Android/issues/10)\n[GitHub issue #11](https://github.com/emmandesu/Miruro-Android/issues/11)"
+  "sha256": "4ff4eeb5fea034b98bc1e2a2b9a9d800aac700dcfa37dabfdd1859de60914d97",
+  "apkUrl": "https://github.com/emmandesu/Miruro-Android/releases/download/v1.0.46/Miruro-1.0.46.apk",
+  "notes": "# Miruro Android 1.0.46\n\n- Opens the signed-in profile automatically when the website leaves the welcome screen above it.\n- When the site stays on a confirmed sign-in success screen, Miruro opens your profile after a short wait.\n\n[GitHub issue #12](https://github.com/emmandesu/Miruro-Android/issues/12)"
 }
