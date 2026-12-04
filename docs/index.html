@@ -14,7 +14,7 @@
   <meta property="og:image" content="https://emmandesu.github.io/Miruro-Android/assets/miruro-banner.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/miruro-logo.png" type="image/png">
-  <link rel="stylesheet" href="landing/style.css?v=7">
+  <link rel="stylesheet" href="landing/style.css?v=8">
   <script src="landing/interactive.js?v=4" defer></script>
   <script src="landing/downloads.js?v=5" defer></script>
 </head>
@@ -26,7 +26,6 @@
       <nav aria-label="Main navigation">
         <a href="#about">About</a>
         <a href="#features">Features</a>
-        <a href="#screenshots">Screenshots</a>
         <a class="nav-download" href="#install">Download</a>
       </nav>
     </div>
@@ -51,7 +50,7 @@
               <img src="landing/screenshots/playback.webp" width="691" height="1536" alt="An episode playing with picture-in-picture, download, captions, lock, and fullscreen controls">
             </a>
           </div>
-          <p class="preview-caption"><a href="#screenshots">View all screenshots</a></p>
+          <p class="preview-caption"><a href="#features">Explore features and screenshots</a></p>
         </div>
       </div>
     </section>
@@ -68,72 +67,86 @@
       </div>
     </section>
 
-    <section id="features" class="features-section section" aria-labelledby="features-title">
+    <section id="features" class="features-section section" aria-labelledby="screenshots">
       <div class="wrap">
-        <h2 id="features-title">What the app adds</h2>
+        <h2 id="screenshots">Explore <span>Miruro Android</span></h2>
         <div class="features">
-          <article><h3>Fullscreen controls</h3><p>Adjust brightness and lock touch or rotation while you watch.</p></article>
-          <article><h3>Picture-in-picture</h3><p>Keep a video playing in a small Android window while using another app.</p></article>
-          <article><h3>Episode downloads</h3><p>Queue supported episodes, track progress, and open saved files in a compatible player.</p></article>
-          <article><h3>Playback recovery</h3><p>If a stream stays stuck after reconnecting, select <strong>Retry</strong> in the player.</p></article>
-          <article><h3>Custom DNS</h3><p>Choose AdGuard, Cloudflare, or System DNS from Client Settings.</p></article>
-          <article><h3>Local diagnostics</h3><p>Record and export logs when you need to report an issue.</p></article>
+          <article>
+            <span class="feature-icon icon-browse" aria-hidden="true"></span>
+            <h3>Browse Miruro</h3>
+            <p>Find the latest episodes on Home, return to your watch history, or reach your profile from the Miruro menu.</p>
+            <div class="feature-screens">
+              <a class="feature-shot" href="landing/screenshots/home.webp" data-screenshot="Home" aria-label="Enlarge Home screenshot">
+                <img class="home-preview" src="landing/screenshots/home.webp" width="691" height="1536" alt="Miruro Home with featured anime and the latest episode releases" loading="lazy" decoding="async">
+                <span>Home</span>
+              </a>
+              <a class="feature-shot" href="landing/miruro-menu.webp" data-screenshot="Miruro menu" aria-label="Enlarge Miruro menu screenshot">
+                <img src="landing/miruro-menu.webp" width="480" height="832" alt="The Miruro menu with profile, history, search, schedule, and sign-in" loading="lazy" decoding="async">
+                <span>Miruro menu</span>
+              </a>
+            </div>
+          </article>
+          <article>
+            <span class="feature-icon icon-play" aria-hidden="true"></span>
+            <h3>Playback controls</h3>
+            <p>Adjust brightness in fullscreen, lock touch or rotation, or keep watching in picture-in-picture. If playback stalls after reconnecting, select <strong>Retry</strong>.</p>
+            <div class="feature-screens">
+              <a class="feature-shot" href="landing/screenshots/playback.webp" data-screenshot="Playback controls" aria-label="Enlarge playback controls screenshot">
+                <img class="playback-preview" src="landing/screenshots/playback.webp" width="691" height="1536" alt="An episode playing with picture-in-picture, download, captions, lock, and fullscreen controls" loading="lazy" decoding="async">
+                <span>Playback controls</span>
+              </a>
+            </div>
+          </article>
+          <article>
+            <span class="feature-icon icon-download" aria-hidden="true"></span>
+            <h3>Episode downloads</h3>
+            <p>Queue supported episodes, track download progress, and open saved files in a compatible player.</p>
+            <div class="feature-screens">
+              <a class="feature-shot" href="landing/screenshots/downloads.webp" data-screenshot="Episode downloads" aria-label="Enlarge episode downloads screenshot">
+                <img class="downloads-preview" src="landing/screenshots/downloads.webp" width="691" height="1536" alt="The Downloads panel with instructions for saving an episode and opening it in a video player" loading="lazy" decoding="async">
+                <span>Episode downloads</span>
+              </a>
+            </div>
+          </article>
+          <article>
+            <span class="feature-icon icon-notifications" aria-hidden="true"></span>
+            <h3>Notifications</h3>
+            <p>See notices from Miruro and AniList when signed in, and choose which Android alerts to receive.</p>
+            <div class="feature-screens">
+              <a class="feature-shot" href="landing/screenshots/notifications.webp" data-screenshot="Notifications" aria-label="Enlarge notifications screenshot">
+                <img class="notifications-preview" src="landing/screenshots/notifications.webp" width="691" height="1536" alt="The Notifications panel with links to app updates and Android notification settings" loading="lazy" decoding="async">
+                <span>Notifications</span>
+              </a>
+            </div>
+          </article>
+          <article>
+            <span class="feature-icon icon-settings" aria-hidden="true"></span>
+            <h3>Client Settings</h3>
+            <p>Choose AdGuard, Cloudflare, or System DNS. Use local diagnostics to record and export logs for an issue report.</p>
+            <div class="feature-screens">
+              <a class="feature-shot" href="landing/client-settings.webp" data-screenshot="Client Settings" aria-label="Enlarge Client Settings screenshot">
+                <img src="landing/client-settings.webp" width="480" height="915" alt="Client Settings with search, player controls, DNS, downloads, and app updates" loading="lazy" decoding="async">
+                <span>Client Settings</span>
+              </a>
+            </div>
+          </article>
+          <article>
+            <span class="feature-icon icon-updates" aria-hidden="true"></span>
+            <h3>Startup and updates</h3>
+            <p>Miruro checks for updates on launch. You can also check manually or read release notes in Client Settings.</p>
+            <div class="feature-screens">
+              <a class="feature-shot" href="landing/screenshots/app-updates.webp" data-screenshot="App updates" aria-label="Enlarge app updates screenshot">
+                <img class="updates-preview" src="landing/screenshots/app-updates.webp" width="691" height="1536" alt="The App updates panel showing the installed version, release notes, and a manual update check" loading="lazy" decoding="async">
+                <span>App updates</span>
+              </a>
+              <a class="feature-shot" href="landing/screenshots/holiday-startup.webp" data-screenshot="Holiday startup screen" aria-label="Enlarge holiday startup screenshot">
+                <img class="startup-preview" src="landing/screenshots/holiday-startup.webp" width="691" height="1536" alt="The holiday startup screen with Miruro’s Santa-hat logo and a loading indicator" loading="lazy" decoding="async">
+                <span>Holiday startup</span>
+              </a>
+            </div>
+          </article>
         </div>
       </div>
-    </section>
-
-    <section id="screenshots" class="wrap gallery section" aria-labelledby="screenshots-title">
-      <h2 id="screenshots-title">Inside the app</h2>
-      <ul class="screenshot-grid" role="list">
-        <li>
-          <a class="gallery-shot" href="landing/screenshots/home.webp" data-screenshot="Home" aria-label="Enlarge Home screenshot">
-            <img src="landing/screenshots/home.webp" width="691" height="1536" alt="Miruro Home with featured anime and the latest episode releases" loading="lazy" decoding="async">
-            <span>Home</span>
-          </a>
-        </li>
-        <li>
-          <a class="gallery-shot" href="landing/screenshots/playback.webp" data-screenshot="Playback controls" aria-label="Enlarge playback controls screenshot">
-            <img src="landing/screenshots/playback.webp" width="691" height="1536" alt="An episode playing with picture-in-picture, download, captions, lock, and fullscreen controls" loading="lazy" decoding="async">
-            <span>Playback controls</span>
-          </a>
-        </li>
-        <li>
-          <a class="gallery-shot" href="landing/screenshots/downloads.webp" data-screenshot="Episode downloads" aria-label="Enlarge episode downloads screenshot">
-            <img class="sheet-shot" src="landing/screenshots/downloads.webp" width="691" height="1536" alt="The Downloads panel with instructions for saving an episode and opening it in a video player" loading="lazy" decoding="async">
-            <span>Episode downloads</span>
-          </a>
-        </li>
-        <li>
-          <a class="gallery-shot" href="landing/screenshots/notifications.webp" data-screenshot="Notifications" aria-label="Enlarge notifications screenshot">
-            <img class="sheet-shot" src="landing/screenshots/notifications.webp" width="691" height="1536" alt="The Notifications panel with links to app updates and Android notification settings" loading="lazy" decoding="async">
-            <span>Notifications</span>
-          </a>
-        </li>
-        <li>
-          <a class="gallery-shot" href="landing/screenshots/app-updates.webp" data-screenshot="App updates" aria-label="Enlarge app updates screenshot">
-            <img class="sheet-shot" src="landing/screenshots/app-updates.webp" width="691" height="1536" alt="The App updates panel showing the installed version, release notes, and a manual update check" loading="lazy" decoding="async">
-            <span>App updates</span>
-          </a>
-        </li>
-        <li>
-          <a class="gallery-shot" href="landing/screenshots/holiday-startup.webp" data-screenshot="Holiday startup screen" aria-label="Enlarge holiday startup screenshot">
-            <img src="landing/screenshots/holiday-startup.webp" width="691" height="1536" alt="The holiday startup screen with Miruro’s Santa-hat logo and a loading indicator" loading="lazy" decoding="async">
-            <span>Holiday startup</span>
-          </a>
-        </li>
-        <li>
-          <a class="gallery-shot" href="landing/miruro-menu.webp" data-screenshot="Miruro menu" aria-label="Enlarge Miruro menu screenshot">
-            <img src="landing/miruro-menu.webp" width="480" height="832" alt="The Miruro menu with profile, history, search, schedule, and sign-in" loading="lazy" decoding="async">
-            <span>Miruro menu</span>
-          </a>
-        </li>
-        <li>
-          <a class="gallery-shot" href="landing/client-settings.webp" data-screenshot="Client Settings" aria-label="Enlarge Client Settings screenshot">
-            <img src="landing/client-settings.webp" width="480" height="915" alt="Client Settings with search, player controls, DNS, downloads, and app updates" loading="lazy" decoding="async">
-            <span>Client Settings</span>
-          </a>
-        </li>
-      </ul>
     </section>
 
     <section id="install" class="wrap download section" aria-labelledby="install-title">
