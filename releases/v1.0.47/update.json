@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "packageName": "com.emflo.miruro",
+  "versionCode": 48,
+  "versionName": "1.0.47",
+  "minSdk": 28,
+  "size": 801718,
+  "sha256": "a35793dba11599991085b0dbed965ffbfb530b17ba4f43e9cfa7723307413e1d",
+  "apkUrl": "https://github.com/emmandesu/Miruro-Android/releases/download/v1.0.47/Miruro-1.0.47.apk",
+  "notes": "# Miruro Android 1.0.47\n\n- After sign-in, Home or your profile starts below the header without a blank gap or misplaced footer. [Issue #13](https://github.com/emmandesu/Miruro-Android/issues/13)\n- After a successful sign-out, Miruro returns to the guest Home page if the website stays blank. [Issue #14](https://github.com/emmandesu/Miruro-Android/issues/14)"
+}
