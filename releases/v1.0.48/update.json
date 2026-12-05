@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "packageName": "com.emflo.miruro",
+  "versionCode": 49,
+  "versionName": "1.0.48",
+  "minSdk": 28,
+  "size": 805886,
+  "sha256": "3aa4ed6080a0f90324aa5460f58c87beeec3402600d4db9154ab3c3169a1e3c8",
+  "apkUrl": "https://github.com/emmandesu/Miruro-Android/releases/download/v1.0.48/Miruro-1.0.48.apk",
+  "notes": "# Miruro Android 1.0.48\n\n- History retries once if the loading placeholders stay visible. If it still needs help, tap **Retry**. [#15](https://github.com/emmandesu/Miruro-Android/issues/15)\n- The app waits for Miruro to finish setting up its page before adding Client Settings, Downloads, and the notification bell. This fixes a startup conflict on History. [#17](https://github.com/emmandesu/Miruro-Android/issues/17)\n- Diagnostics now distinguish idle and interrupted HTTPS connections from failures to open a connection. [#16](https://github.com/emmandesu/Miruro-Android/issues/16)"
+}
