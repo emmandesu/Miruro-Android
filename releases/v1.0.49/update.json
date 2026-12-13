@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "packageName": "com.emflo.miruro",
+  "versionCode": 50,
+  "versionName": "1.0.49",
+  "minSdk": 28,
+  "size": 809982,
+  "sha256": "407274923b192a98f0037ae3894a549382339710b255ce4c39b4cd81dfec0bb4",
+  "apkUrl": "https://github.com/emmandesu/Miruro-Android/releases/download/v1.0.49/Miruro-1.0.49.apk",
+  "notes": "# Miruro Android 1.0.49\n\n- Client Settings opens from the account avatar in a floating panel styled after Miruro 2.5.1. It has fixed search, grouped icon rows, and a version footer. Returning from a setting restores the search and scroll position. The panel follows Full Glass on devices that support Android window blur.\n- Downloads and Client Settings are available from the redesigned account menu. Android Back follows the account menu\u2019s navigation, and app update controls fit the new notification panel.\n- Watch History keeps its scroll position while the site loads more entries.\n\n[Miruro 2.5.1 compatibility issue #18](https://github.com/emmandesu/Miruro-Android/issues/18)"
+}
