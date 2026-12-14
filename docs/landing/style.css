@@ -144,19 +144,14 @@ h1 span, .about h2 span { color: var(--accent); }
 .phone-stack { position: relative; aspect-ratio: 1; }
 .phone-shot {
   position: absolute;
-  overflow: hidden;
-  padding: .45rem;
-  border: 1px solid #636d6a;
-  border-radius: clamp(1.12rem, 3vw, 2rem);
-  background: #121315;
-  box-shadow: 0 1.3rem 2.7rem #070b0ade, 0 0 0 1px #0a0e0d;
-  transition: transform 180ms ease, border-color 180ms ease;
+  filter: drop-shadow(0 1rem 1.05rem #070b0ac4);
+  transition: transform 180ms ease;
 }
 
-.phone-shot img { width: 100%; height: auto; border-radius: clamp(.8rem, 2.6vw, 1.62rem); }
-.phone-shot:hover, .phone-shot:focus-visible { border-color: var(--accent); transform: translateY(-.36rem); }
+.phone-shot img { width: 100%; height: auto; }
+.phone-shot:hover, .phone-shot:focus-visible { transform: translateY(-.36rem); }
 .phone-front { z-index: 2; width: 46%; inset: 0 11% auto auto; }
-.phone-back { z-index: 1; width: 43%; inset: 8% auto auto 10%; border-color: #53615d; }
+.phone-back { z-index: 1; width: 43%; inset: 8% auto auto 10%; }
 .phone-back:focus-visible { z-index: 3; }
 .preview-caption { position: relative; z-index: 3; margin-top: 1rem; text-align: center; color: var(--muted); font-size: .86rem; }
 
@@ -445,7 +440,6 @@ summary:hover { color: var(--accent-hover); }
 }
 
 @media (max-width: 25rem) {
-  .phone-shot { padding: .3rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {

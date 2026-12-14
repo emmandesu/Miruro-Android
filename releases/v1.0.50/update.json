@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "packageName": "com.emflo.miruro",
+  "versionCode": 51,
+  "versionName": "1.0.50",
+  "minSdk": 28,
+  "size": 810065,
+  "sha256": "5eced14316439a27725933968062d619d3f9e5b06a442d4649ba0d17be23983e",
+  "apkUrl": "https://github.com/emmandesu/Miruro-Android/releases/download/v1.0.50/Miruro-1.0.50.apk",
+  "notes": "# Miruro Android 1.0.50\n\n- Centered the holiday cat in the Android launcher icon while keeping the hat visible on round and rounded-square launchers. The themed icon uses the same placement. [Issue #19](https://github.com/emmandesu/Miruro-Android/issues/19)"
+}
