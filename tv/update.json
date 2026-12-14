@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "packageName": "com.emflo.miruro.tv",
-  "versionCode": 2,
-  "versionName": "1.1.0",
+  "versionCode": 3,
+  "versionName": "1.2.0",
   "minSdk": 28,
-  "size": 822294,
-  "sha256": "d7e78ffd88f4d5de14c84622b279800a3814851688917d9f28a4073bf3566ec3",
-  "apkUrl": "https://github.com/emmandesu/Miruro-Android/releases/download/v1.1.0_tv/Miruro-1.1.0_tv.apk",
-  "notes": "## Miruro TV 1.1.0\n\n- Added the Santa-hat launcher icon and a winter startup screen.\n- Playback attempts to recover after the connection returns. Press Up and choose Retry if a stream stays stalled. The player restores the episode position when possible.\n- The playback controls show a compact episode title. The TV navigation rail, remote playback shortcuts, and fullscreen controls are available throughout the app.\n- Fixed the AniList sign-in return flow so successful sign-ins bring you back to Miruro.\n- Added AdGuard (default), Cloudflare, and System DNS for browsing and native transfers. Existing System DNS and AdGuard choices carry forward. NextDNS selections move to AdGuard.\n- App updates check on launch with Update now, Remind me later, and Skip this version. Client Settings has Back navigation and GitHub links in About and Diagnostics.\n\n### Installing from TV 1.0.0\n\nDownload this TV APK and install it over the existing Miruro TV app to keep its data. This one-time manual update moves the TV app to the renamed GitHub repository. Later TV releases use the in-app TV update channel.\n\n[GitHub issue #7](https://github.com/emmandesu/Miruro-Android/issues/7)"
+  "size": 843000,
+  "sha256": "e0f100a639d9d8ae1fb8d5aad7eb1be6c436cf68762304f9ae62aaea9dc78884",
+  "apkUrl": "https://github.com/emmandesu/Miruro-Android/releases/download/v1.2.0_tv/Miruro-1.2.0_tv.apk",
+  "notes": "# Miruro TV 1.2.0\n\n- Added Community to the TV navigation rail.\n- Updated Client Settings with Miruro\u2019s glass styling, grouped controls, search and visible remote focus.\n- Updated the Account menu and notification panel for Miruro 2.5.1. Back handles the new menus and What\u2019s New dialog.\n- Brought over the Android fixes for the sign-in welcome screen, sign-out, and History getting stuck loading.\n- Added MyAnimeList authorization and native file pickers for account imports and backups on TVs with a compatible picker.\n- Kept playback controls within the active video player so the remote Settings shortcut avoids opening Account settings. Kept play/pause, seeking, fullscreen, Retry and supported stream downloads on the remote.\n- Centered the holiday launcher artwork.\n\nRequires Android TV or Google TV with Android 9 or later and Android System WebView."
 }
