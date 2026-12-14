@@ -65,11 +65,13 @@ A few more things that make everyday watching easier:
 
 <img src="docs/assets/miruro-tv-banner.png" alt="Miruro TV launcher banner" width="320">
 
-**[Download Miruro TV 1.1.0](https://github.com/emmandesu/Miruro-Android/releases/tag/v1.1.0_tv)**
+**[Download Miruro TV 1.2.0](https://github.com/emmandesu/Miruro-Android/releases/tag/v1.2.0_tv)**
 
-A separate TV app with a native navigation rail, clear D-pad focus, TV keyboard input and a fading playback control bar. Browse with the arrows and OK; on the player, OK plays/pauses, Left/Right seeks ten seconds and Up opens controls and lets you retry a stalled stream. TV 1.0.0 users can install the 1.1.0 APK over their existing TV app to keep their data. It installs alongside the phone app and uses its own TV update channel.
+Browse Home, Discover, Community and Watch History with your remote. Client Settings supports search with the TV keyboard. During playback, OK plays or pauses, Left and Right seek ten seconds, and Up opens controls including Retry when the stream stalls.
 
-Requires **Android TV / Google TV with Android 9+ and an up-to-date Android System WebView**. Xiaomi-style standard remotes are supported by the input mapping; physical-device confirmation remains pending. See the [TV setup and remote guide](docs/android-tv.md) for installation, compatibility and controls.
+Miruro TV installs alongside the phone app and has its own update channel. Install the TV APK over your existing TV app to keep your data. For subsequent updates, open **Client Settings → Support → App updates**.
+
+Requires **Android TV or Google TV with Android 9+ and an up-to-date Android System WebView**. See the [TV setup and remote guide](docs/android-tv.md) for installation, compatibility and controls.
 
 ## Get started
 

@@ -3,12 +3,11 @@
 ![Miruro TV](assets/miruro-tv-banner.png)
 
 Created by Emmanuel Flores. An unofficial Android TV / Google TV client for
-https://miruro.cx/, based on the Miruro Android 1.0.43 client. This is a
-separate TV application, with its own data and update channel.
+https://miruro.cx/ with its own data and update channel.
 
 - Application: **Miruro TV**
 - Package: `com.emflo.miruro.tv`
-- Version: `1.1.0` · versionCode **2**
+- Version: `1.2.0` · versionCode **3**
 - Minimum: **Android TV / Google TV with Android 9 / API 28**
 - Compile / target: **Android 16 / API 36**
 - Android System WebView must be installed, enabled and current. No browser
@@ -17,8 +16,8 @@ separate TV application, with its own data and update channel.
 
 ## Made for a remote
 
-A native navigation rail offers Home, Discover, Search, History, Downloads,
-Client Settings and Remote guide. Controls have a strong lavender focus state,
+A native navigation rail offers Home, Discover, Community, Search, History,
+Downloads, Client Settings and Remote guide. Controls have a strong lavender focus state,
 large tap/focus targets and scrolling support. The TV launcher has a dedicated
 320×180 banner, holiday launcher icon, Leanback launcher entry and landscape layout.
 Touchscreens are explicitly optional. The app keeps sensible TV safe margins
@@ -59,9 +58,12 @@ Existing provider fullscreen callbacks are supported as well.
 AdGuard is the default DNS provider. Cloudflare and System DNS are also
 available. These choices apply to browsing, app updates, and supported native
 transfers. Existing AdGuard and System DNS settings carry forward. A saved
-NextDNS setting moves to AdGuard. The app includes the holiday startup screen,
-the AniList return fix, Back navigation in Client Settings, a GitHub link in
-About, and a Report an issue link in Diagnostics. Popup filtering, AniList/community sign-in windows, downloads with
+NextDNS setting moves to AdGuard. Client Settings has a searchable layout,
+Back navigation, a GitHub link in About, and a Report an issue link in Diagnostics.
+Miruro TV supports the updated Account and Notifications panels, fixes for
+sign-in, sign-out and Watch History, and MyAnimeList authorization. Account
+imports and backups use the TV document picker when one is available.
+The holiday startup screen, popup filtering, AniList/community sign-in windows, downloads with
 queue/progress/cancel/Open with, notifications, licenses and opt-in diagnostics
 are retained. Touch lock, rotation lock and the phone brightness overlay are
 not shown in the TV player. Normal screen-awake behavior follows playback.
@@ -75,15 +77,14 @@ Miruro and its providers. No content is hosted by this client.
 
 ## Install and update
 
-Sideload **[Miruro-1.1.0_tv.apk](https://github.com/emmandesu/Miruro-Android/releases/download/v1.1.0_tv/Miruro-1.1.0_tv.apk)** on the TV. Allow installation for the app you use
+Sideload **[Miruro-1.2.0_tv.apk](https://github.com/emmandesu/Miruro-Android/releases/download/v1.2.0_tv/Miruro-1.2.0_tv.apk)** on the TV. Allow installation for the app you use
 to open that file if Android asks. It appears in the TV launcher as Miruro TV.
 The phone app can remain installed; the two packages do not replace each other
 or share sign-in, download history or preferences.
 
-Upgrading from TV 1.0.0 requires this one-time manual install because it points
-to the old repository and expects the legacy TV version name. Install over the
-existing TV app to retain its data. The same package and signing certificate
-are used.
+Install over the existing TV app to retain its data. TV 1.0.0 requires a
+one-time manual install because it points to the old repository and expects the
+legacy TV version name.
 
 This version checks on launch and offers Update now, Remind me later, and Skip
 this version. To check manually, open **Client Settings → Support → App

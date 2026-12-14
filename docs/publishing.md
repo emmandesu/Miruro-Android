@@ -8,3 +8,8 @@ The publisher verifies the owner signing certificate and checksums, creates the 
 
 Use the original owner key and a higher numeric versionCode for each new release. Signing happens privately before upload. Do not upload private source archives, keystores, key passwords or other credentials.
 
+For Android TV, stage the four files under `tv/releases/vVERSION_tv/`. After
+verifying the public APK, the TV publisher updates `tv/update.json` and syncs
+the version and download links in the repository README and the
+[TV setup and remote guide](android-tv.md).
+

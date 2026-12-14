@@ -31,6 +31,46 @@ def optional_api(endpoint):
     raise RuntimeError(result.stderr.strip() or 'GitHub API unavailable')
 
 
+def update_file(path, previous, content, message):
+    request = {'message': message, 'content': base64.b64encode(content).decode(), 'branch': 'main'}
+    if previous:
+        request['sha'] = previous['sha']
+    with tempfile.TemporaryDirectory() as temp:
+        payload = Path(temp) / 'request.json'
+        payload.write_text(json.dumps(request))
+        gh('api', '--method', 'PUT', f'repos/{REPO}/contents/{path}', '--input', payload)
+
+
+def sync_download_docs(meta, tag, filename):
+    version = meta['versionName']
+    releases = f'https://github.com/{REPO}/releases'
+    release_root = re.escape(releases)
+    docs = {
+        'README.md': [
+            (rf'^\*\*\[Download Miruro TV [^\]\n]+\]\({release_root}/tag/v[^)\n]+_tv\)\*\*$',
+             f'**[Download Miruro TV {version}]({releases}/tag/{tag})**'),
+        ],
+        'docs/android-tv.md': [
+            (r'^- Version: `[^`\n]+` · versionCode \*\*\d+\*\*$',
+             f"- Version: `{version}` · versionCode **{meta['versionCode']}**"),
+            (rf'\*\*\[Miruro-[^\]\n]+_tv\.apk\]\({release_root}/download/v[^/\n]+_tv/Miruro-[^)\n]+_tv\.apk\)\*\*',
+             f'**[{filename}]({releases}/download/{tag}/{filename})**'),
+        ],
+    }
+    for path, replacements in docs.items():
+        current = optional_api(f'repos/{REPO}/contents/{path}?ref=main')
+        if not current:
+            raise RuntimeError(f'Missing TV release documentation: {path}')
+        original = base64.b64decode(current['content']).decode('utf-8')
+        updated = original
+        for pattern, replacement in replacements:
+            updated, matches = re.subn(pattern, replacement, updated, flags=re.MULTILINE)
+            if matches != 1:
+                raise RuntimeError(f'Expected exactly one TV release entry in {path}')
+        if updated != original:
+            update_file(path, current, updated.encode('utf-8'), f'Update {path} for Miruro TV {version}')
+
+
 def validate(folder):
     meta = json.loads((folder / 'update.json').read_text())
     version = meta.get('versionName', '')
@@ -114,19 +154,14 @@ def publish(root):
             if hashlib.sha256(downloaded.read_bytes()).digest() != hashlib.sha256(asset.read_bytes()).digest():
                 raise ValueError('Published release asset differs from the staged file')
     if pointer is None or json.loads(base64.b64decode(pointer['content'])) != meta:
-        request = {'message': f'Activate Miruro TV {version} in-app updates',
-                   'content': base64.b64encode((folder / 'update.json').read_bytes()).decode(), 'branch': 'main'}
-        if pointer:
-            request['sha'] = pointer['sha']
-        with tempfile.TemporaryDirectory() as temp:
-            path = Path(temp) / 'request.json'
-            path.write_text(json.dumps(request))
-            gh('api', '--method', 'PUT', f'repos/{REPO}/contents/tv/update.json', '--input', path)
+        update_file('tv/update.json', pointer, (folder / 'update.json').read_bytes(),
+                    f'Activate Miruro TV {version} in-app updates')
     # Read the live API pointer back after mutation, to detect incomplete publication.
     live = optional_api(f'repos/{REPO}/contents/tv/update.json?ref=main')
     if not live or json.loads(base64.b64decode(live['content'])) != meta:
         raise RuntimeError('Live update metadata verification failed')
-    print(f'Published Miruro {version}: signed APK and live update metadata verified.')
+    sync_download_docs(meta, tag, apk.name)
+    print(f'Published Miruro TV {version}: signed APK and live update metadata verified, and download documentation synced.')
 
 
 if __name__ == '__main__':
