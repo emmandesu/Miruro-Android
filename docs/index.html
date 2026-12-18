@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Miruro Android | Unofficial Companion App</title>
   <meta name="description" content="Download Miruro Android, Emmanuel Flores’s unofficial companion app for Miruro. Explore fullscreen controls, picture-in-picture, downloads, and Client Settings.">
-  <meta name="theme-color" content="#121315">
+  <meta name="theme-color" content="#111216">
   <link rel="canonical" href="https://emmandesu.github.io/Miruro-Android/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://emmandesu.github.io/Miruro-Android/">
@@ -14,8 +14,8 @@
   <meta property="og:image" content="https://emmandesu.github.io/Miruro-Android/assets/miruro-banner.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/miruro-logo.png" type="image/png">
-  <link rel="stylesheet" href="landing/style.css?v=9">
-  <script src="landing/interactive.js?v=4" defer></script>
+  <link rel="stylesheet" href="landing/style.css?v=10">
+  <script src="landing/interactive.js?v=5" defer></script>
   <script src="landing/downloads.js?v=5" defer></script>
 </head>
 <body>
@@ -23,11 +23,13 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a href="./" class="brand"><img src="assets/miruro-logo.png" width="36" height="36" alt="">Miruro <span>Android</span></a>
-      <nav aria-label="Main navigation">
-        <a href="#about">About</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#content" aria-current="location">Home</a>
         <a href="#features">Features</a>
-        <a class="nav-download" href="#install">Download</a>
+        <a href="#about">About</a>
+        <a href="#install">Download</a>
       </nav>
+      <a class="project-link" href="https://github.com/emmandesu/Miruro-Android">GitHub <span aria-hidden="true">↗&#xfe0e;</span></a>
     </div>
   </header>
 
@@ -35,10 +37,13 @@
     <section class="hero" aria-labelledby="title">
       <div class="wrap hero-inner">
         <div class="hero-copy">
-          <h1 id="title"><span>Miruro</span><br>for Android</h1>
-          <p class="lede">An unofficial companion for the Miruro website. Watch fullscreen, save supported episodes for later, and keep playback controls close at hand.</p>
-          <a class="button primary hero-download" href="#install">Download Miruro</a>
-          <p class="requirements">Android 9+ · Phones and Android TV</p>
+          <h1 id="title">Miruro <span>for Android</span></h1>
+          <p class="lede">The unofficial companion app for the Miruro website. Watch fullscreen, download supported episodes, and pick up where you left off.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#install"><span class="download-arrow" aria-hidden="true">↓</span> Download Miruro</a>
+            <a class="button secondary" href="#features">Explore features</a>
+          </div>
+          <p class="requirements">Phones, tablets and Android TV <span aria-hidden="true">·</span> Android 9+</p>
         </div>
 
         <div id="preview" class="preview" role="group" aria-label="App screenshots">
@@ -50,26 +55,13 @@
               <img src="landing/screenshots/playback-v251.webp" width="720" height="1572" alt="Miruro’s Chiikawa Watch page with picture-in-picture, touch lock, episode navigation, and comments">
             </a>
           </div>
-          <p class="preview-caption"><a href="#features">Explore features and screenshots</a></p>
         </div>
-      </div>
-    </section>
-
-    <section id="about" class="wrap about section" aria-labelledby="about-title">
-      <div class="about-art" aria-hidden="true">
-        <img class="mascots" src="landing/mascots.webp" alt="" width="920" height="307" loading="lazy">
-        <img class="app-mark" src="assets/miruro-logo.png" alt="" width="72" height="72" loading="lazy">
-      </div>
-      <div>
-        <h2 id="about-title">What is <span>Miruro Android?</span></h2>
-        <p>Miruro Android opens the Miruro website in a dedicated app. You can browse the same catalog and sign in on the site, with Android controls for fullscreen, downloads, and app updates.</p>
-        <p>Open <strong>Client Settings</strong> from the Miruro menu to adjust the player, choose a DNS provider, or find diagnostics.</p>
       </div>
     </section>
 
     <section id="features" class="features-section section" aria-labelledby="screenshots">
       <div class="wrap">
-        <h2 id="screenshots">Explore <span>Miruro Android</span></h2>
+        <h2 id="screenshots">Explore Miruro Android</h2>
         <div class="features">
           <article>
             <span class="feature-icon icon-browse" aria-hidden="true"></span>
@@ -149,6 +141,18 @@
       </div>
     </section>
 
+    <section id="about" class="wrap about section" aria-labelledby="about-title">
+      <div class="about-art" aria-hidden="true">
+        <img class="mascots" src="landing/mascots.webp" alt="" width="920" height="307" loading="lazy">
+        <img class="app-mark" src="assets/miruro-logo.png" alt="" width="72" height="72" loading="lazy">
+      </div>
+      <div>
+        <h2 id="about-title">About Miruro Android</h2>
+        <p>Miruro Android opens the Miruro website in a dedicated app. You can browse the same catalog and sign in on the site, with Android controls for fullscreen, downloads, and app updates.</p>
+        <p>Open <strong>Client Settings</strong> from the Miruro menu to adjust the player, choose a DNS provider, or find diagnostics.</p>
+      </div>
+    </section>
+
     <section id="install" class="wrap download section" aria-labelledby="install-title">
       <div class="section-heading">
         <h2 id="install-title">Download Miruro</h2>
@@ -175,7 +179,7 @@
             <span class="device-icon television" aria-hidden="true"></span>
             <div><h3 id="tv-title">Android TV</h3><p>Android TV and Google TV · Android 9+</p></div>
           </div>
-          <a class="button secondary" data-download-channel="tv" href="https://github.com/emmandesu/Miruro-Android/releases/tag/v1.1.0_tv">Download Android TV APK</a>
+          <a class="button secondary" data-download-channel="tv" href="https://github.com/emmandesu/Miruro-Android/releases/tag/v1.2.0_tv">Download Android TV APK</a>
           <details>
             <summary>TV installation</summary>
             <ol class="steps">
@@ -188,7 +192,7 @@
       </div>
 
       <div id="download-stats" class="download-stat">
-        <p><strong data-download-count>—</strong> total APK downloads</p>
+        <p aria-live="polite"><strong data-download-count>—</strong> total APK downloads</p>
         <p class="download-source">Android and Android TV · <a href="https://github.com/emmandesu/Miruro-Android/releases">GitHub Releases</a></p>
         <p class="download-note" data-download-status hidden></p>
       </div>

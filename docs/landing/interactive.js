@@ -20,3 +20,27 @@ if (typeof dialog.showModal === "function") {
 
   dialog.addEventListener("close", () => opener?.focus());
 }
+
+const navigation = Array.from(document.querySelectorAll(".main-nav a"), link => ({
+  link,
+  section: document.getElementById(link.hash.slice(1)),
+}));
+
+function updateNavigation() {
+  const active = navigation.reduce((current, item) =>
+    item.section.getBoundingClientRect().top <= 100 ? item : current,
+  navigation[0]);
+
+  for (const item of navigation) {
+    if (item === active) {
+      item.link.setAttribute("aria-current", "location");
+    } else {
+      item.link.removeAttribute("aria-current");
+    }
+  }
+}
+
+window.addEventListener("scroll", updateNavigation, { passive: true });
+window.addEventListener("resize", updateNavigation);
+window.addEventListener("pageshow", updateNavigation);
+updateNavigation();
