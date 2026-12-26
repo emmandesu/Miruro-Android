@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "packageName": "com.emflo.miruro.tv",
-  "versionCode": 4,
-  "versionName": "1.2.1",
+  "versionCode": 5,
+  "versionName": "1.2.2",
   "minSdk": 28,
-  "size": 843000,
-  "sha256": "24627307a4d4c3ec1885ca1686e8c6f7f9edc62c03983f336b2cf39e3055e51f",
-  "apkUrl": "https://github.com/emmandesu/Miruro-Android/releases/download/v1.2.1_tv/Miruro-1.2.1_tv.apk",
-  "notes": "# Miruro TV 1.2.1\n\n- Pressing OK or Enter now activates highlighted website buttons and links, including the announcement close buttons and **Play episode**.\n- The TV keyboard opens when you select a text field, so browsing past search no longer interrupts remote navigation.\n- Holding OK in a player menu no longer repeats the selected action."
+  "size": 847096,
+  "sha256": "7d342d604e867235ff2c7957d6af6ac825f9fd9908c722853eee89e764826b62",
+  "apkUrl": "https://github.com/emmandesu/Miruro-Android/releases/download/v1.2.2_tv/Miruro-1.2.2_tv.apk",
+  "notes": "# Miruro TV 1.2.2\n\n- Search now opens a native TV text field so the remote controls the keyboard while you type. Select Search to show results or Cancel to keep your previous query.\n- Highlighted Client Settings rows now switch their text, icons and arrows together so they stay readable on light and dark accents."
 }
