@@ -142,8 +142,11 @@ def publish(root):
         target = os.environ.get('GITHUB_SHA', '')
         if not re.fullmatch(r'[0-9a-f]{40}', target):
             raise ValueError('Missing commit SHA')
+        title = f'Miruro TV {version}'
+        if meta['notes'].split('\n', 1)[0].strip().casefold() == f'# {title} Hotfix'.casefold():
+            title += ' Hotfix'
         gh('release', 'create', tag, *assets, '--repo', REPO, '--target', target,
-           '--title', f'Miruro TV {version}', '--latest=false', '--notes-file', folder / 'release-notes.md')
+           '--title', title, '--latest=false', '--notes-file', folder / 'release-notes.md')
     elif existing.get('draft') or existing.get('prerelease'):
         raise RuntimeError('Existing version is not a stable published release')
     # Verify the actual public assets before pointing installed apps to them.

@@ -16,8 +16,9 @@ https://miruro.cx/ with its own data and update channel.
 
 ## Made for a remote
 
-A native navigation rail offers Home, Discover, Community, Search, History,
-Downloads, Client Settings and Remote guide. Controls have a strong lavender focus state,
+Choose **Play / Pause** in the sidebar to open the featured episode on Home or control playback on the Watch page. Choose **Site menu** to jump to Miruro’s own navigation. You can also press Up from the highlighted Play button on Home.
+
+The TV sidebar also includes Home, Discover, Community, Search, History, Downloads, Client Settings and Remote guide. Controls have a strong lavender focus state,
 large tap/focus targets and scrolling support. The TV launcher has a dedicated
 320×180 banner, holiday launcher icon, Leanback launcher entry and landscape layout.
 Touchscreens are explicitly optional. The app keeps sensible TV safe margins
@@ -36,7 +37,7 @@ The player control bar includes rewind, play/pause, forward, captions, player
 settings, fullscreen, and download. It shows the current episode title. If the
 stream stalls, press Up to focus Retry. Miruro first attempts recovery in the
 player and restores the previous playback position where the provider supports
-seeking. The controls fade while playing and stay available when paused. Search and login use the television's own keyboard. Bluetooth
+seeking. The controls fade while playing and stay available when paused. Search results update as you type. Choose **Done** to close the keyboard, then press Down to browse results. Bluetooth
 and USB keyboards can also type normally. Xiaomi's standard Android TV D-pad
 remote uses the same supported key codes; optional media and gamepad A keys are
 handled too.

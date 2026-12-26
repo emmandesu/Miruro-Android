@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "packageName": "com.emflo.miruro.tv",
+  "versionCode": 6,
+  "versionName": "1.2.3",
+  "minSdk": 28,
+  "size": 847096,
+  "sha256": "4ea50ac58827961d8987a213a1898e45d596679d44fcb82a1b837a2ca90732f6",
+  "apkUrl": "https://github.com/emmandesu/Miruro-Android/releases/download/v1.2.3_tv/Miruro-1.2.3_tv.apk",
+  "notes": "# Miruro TV 1.2.3 Hotfix\n\n- Select **Play / Pause** in the TV sidebar to open the featured episode on Home or start and pause the current episode. On the Watch page, OK now starts playback on the first press when the player is highlighted.\n- Choose **Site menu** in the sidebar or press Up from the featured Play button to reach Miruro\u2019s navigation without scrolling through Home.\n- Search results update as you type. Choose **Done** to close the keyboard and browse results. Search no longer submits the web form or sends Enter.\n- Smaller header, navigation and player icons leave more room for content."
+}

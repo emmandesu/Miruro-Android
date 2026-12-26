@@ -67,7 +67,7 @@ A few more things that make everyday watching easier:
 
 **[Download Miruro TV 1.2.2](https://github.com/emmandesu/Miruro-Android/releases/tag/v1.2.2_tv)**
 
-Browse Home, Discover, Community and Watch History with your remote. Client Settings supports search with the TV keyboard. During playback, OK plays or pauses, Left and Right seek ten seconds, and Up opens controls including Retry when the stream stalls.
+Use **Play / Pause** in the TV sidebar to open the featured episode or control the player. Choose **Site menu** to jump to Miruro’s navigation. Search shows results as you type. Choose **Done** to browse the results. During playback, OK plays or pauses, Left and Right seek ten seconds, and Up opens controls including Retry when the stream stalls.
 
 Miruro TV installs alongside the phone app and has its own update channel. Install the TV APK over your existing TV app to keep your data. For subsequent updates, open **Client Settings → Support → App updates**.
 
@@ -153,5 +153,3 @@ PiP repair in 1.0.26 removes the duplicate audio-focus controller and moves manu
 Open **Client Settings → Support → Diagnostic logs**, enable recording, then reproduce the problem. Use **Capture state / mark issue** if helpful and choose **Export diagnostic report** to save the JSON file. Live events can be paused for reading.
 
 Version 1.0.27 adds a timed event timeline and player state snapshots, PiP decision flags and commands, categorized script/resource errors, renderer stalls and Android process-exit context where available. Reports exclude credentials, full URLs, page/response text and raw console messages. Recording cannot recover earlier events; a pause with no recent app command does not prove its cause. Logs rotate within 1 MB. **1,210 automated checks pass**; physical-device event delivery still needs verification.
-
-
