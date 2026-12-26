@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "packageName": "com.emflo.miruro.tv",
-  "versionCode": 3,
-  "versionName": "1.2.0",
+  "versionCode": 4,
+  "versionName": "1.2.1",
   "minSdk": 28,
   "size": 843000,
-  "sha256": "e0f100a639d9d8ae1fb8d5aad7eb1be6c436cf68762304f9ae62aaea9dc78884",
-  "apkUrl": "https://github.com/emmandesu/Miruro-Android/releases/download/v1.2.0_tv/Miruro-1.2.0_tv.apk",
-  "notes": "# Miruro TV 1.2.0\n\n- Added Community to the TV navigation rail.\n- Updated Client Settings with Miruro\u2019s glass styling, grouped controls, search and visible remote focus.\n- Updated the Account menu and notification panel for Miruro 2.5.1. Back handles the new menus and What\u2019s New dialog.\n- Brought over the Android fixes for the sign-in welcome screen, sign-out, and History getting stuck loading.\n- Added MyAnimeList authorization and native file pickers for account imports and backups on TVs with a compatible picker.\n- Kept playback controls within the active video player so the remote Settings shortcut avoids opening Account settings. Kept play/pause, seeking, fullscreen, Retry and supported stream downloads on the remote.\n- Centered the holiday launcher artwork.\n\nRequires Android TV or Google TV with Android 9 or later and Android System WebView."
+  "sha256": "24627307a4d4c3ec1885ca1686e8c6f7f9edc62c03983f336b2cf39e3055e51f",
+  "apkUrl": "https://github.com/emmandesu/Miruro-Android/releases/download/v1.2.1_tv/Miruro-1.2.1_tv.apk",
+  "notes": "# Miruro TV 1.2.1\n\n- Pressing OK or Enter now activates highlighted website buttons and links, including the announcement close buttons and **Play episode**.\n- The TV keyboard opens when you select a text field, so browsing past search no longer interrupts remote navigation.\n- Holding OK in a player menu no longer repeats the selected action."
 }
