@@ -65,7 +65,7 @@ A few more things that make everyday watching easier:
 
 <img src="docs/assets/miruro-tv-banner.png" alt="Miruro TV launcher banner" width="320">
 
-**[Download Miruro TV 1.2.2](https://github.com/emmandesu/Miruro-Android/releases/tag/v1.2.2_tv)**
+**[Download Miruro TV 1.2.3](https://github.com/emmandesu/Miruro-Android/releases/tag/v1.2.3_tv)**
 
 Use **Play / Pause** in the TV sidebar to open the featured episode or control the player. Choose **Site menu** to jump to Miruro’s navigation. Search shows results as you type. Choose **Done** to browse the results. During playback, OK plays or pauses, Left and Right seek ten seconds, and Up opens controls including Retry when the stream stalls.
 
