@@ -7,7 +7,7 @@ https://miruro.cx/ with its own data and update channel.
 
 - Application: **Miruro TV**
 - Package: `com.emflo.miruro.tv`
-- Version: `1.2.2` · versionCode **5**
+- Version: `1.2.3` · versionCode **6**
 - Minimum: **Android TV / Google TV with Android 9 / API 28**
 - Compile / target: **Android 16 / API 36**
 - Android System WebView must be installed, enabled and current. No browser
@@ -78,7 +78,7 @@ Miruro and its providers. No content is hosted by this client.
 
 ## Install and update
 
-Sideload **[Miruro-1.2.2_tv.apk](https://github.com/emmandesu/Miruro-Android/releases/download/v1.2.2_tv/Miruro-1.2.2_tv.apk)** on the TV. Allow installation for the app you use
+Sideload **[Miruro-1.2.3_tv.apk](https://github.com/emmandesu/Miruro-Android/releases/download/v1.2.3_tv/Miruro-1.2.3_tv.apk)** on the TV. Allow installation for the app you use
 to open that file if Android asks. It appears in the TV launcher as Miruro TV.
 The phone app can remain installed; the two packages do not replace each other
 or share sign-in, download history or preferences.
