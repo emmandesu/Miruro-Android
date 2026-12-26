@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "packageName": "com.emflo.miruro.tv",
-  "versionCode": 5,
-  "versionName": "1.2.2",
+  "versionCode": 6,
+  "versionName": "1.2.3",
   "minSdk": 28,
   "size": 847096,
-  "sha256": "7d342d604e867235ff2c7957d6af6ac825f9fd9908c722853eee89e764826b62",
-  "apkUrl": "https://github.com/emmandesu/Miruro-Android/releases/download/v1.2.2_tv/Miruro-1.2.2_tv.apk",
-  "notes": "# Miruro TV 1.2.2\n\n- Search now opens a native TV text field so the remote controls the keyboard while you type. Select Search to show results or Cancel to keep your previous query.\n- Highlighted Client Settings rows now switch their text, icons and arrows together so they stay readable on light and dark accents."
+  "sha256": "4ea50ac58827961d8987a213a1898e45d596679d44fcb82a1b837a2ca90732f6",
+  "apkUrl": "https://github.com/emmandesu/Miruro-Android/releases/download/v1.2.3_tv/Miruro-1.2.3_tv.apk",
+  "notes": "# Miruro TV 1.2.3 Hotfix\n\n- Select **Play / Pause** in the TV sidebar to open the featured episode on Home or start and pause the current episode. On the Watch page, OK now starts playback on the first press when the player is highlighted.\n- Choose **Site menu** in the sidebar or press Up from the featured Play button to reach Miruro\u2019s navigation without scrolling through Home.\n- Search results update as you type. Choose **Done** to close the keyboard and browse results. Search no longer submits the web form or sends Enter.\n- Smaller header, navigation and player icons leave more room for content."
 }
