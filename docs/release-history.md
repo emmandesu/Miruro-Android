@@ -2,6 +2,10 @@
 
 For complete notes and APK assets, see [GitHub Releases](https://github.com/emmandesu/Miruro-Android/releases).
 
+## [Android 1.0.52](https://github.com/emmandesu/Miruro-Android/releases/tag/v1.0.52)
+
+Fixed the brightness change that could persist after leaving fullscreen or closing Miruro. On affected systems, the slider adjusts the video picture only. Tap the sun, set the slider to 50%, or exit fullscreen to restore the original picture. [Issue #20](https://github.com/emmandesu/Miruro-Android/issues/20)
+
 ## [Android 1.0.51](https://github.com/emmandesu/Miruro-Android/releases/tag/v1.0.51)
 
 Leaving fullscreen with Back or the player button restores the previous brightness, including automatic brightness when enabled. The slider resets for the next fullscreen session. [Issue #20](https://github.com/emmandesu/Miruro-Android/issues/20)

@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "packageName": "com.emflo.miruro",
+  "versionCode": 54,
+  "versionName": "1.0.52",
+  "minSdk": 28,
+  "size": 810065,
+  "sha256": "089970405942334951010a7cd5d0943a94626c8ebbba962606d4aaf33a36ca6b",
+  "apkUrl": "https://github.com/emmandesu/Miruro-Android/releases/download/v1.0.52/Miruro-1.0.52.apk",
+  "notes": "# Miruro Android 1.0.52\n\nFixed a bug that could leave the display too bright after exiting fullscreen or closing Miruro. On affected systems, the slider now adjusts only the video picture and leaves screen brightness under device control.\n\nTap the sun or move the slider to 50% to restore the original picture. Exiting fullscreen also resets the adjustment.\n\n[Issue #20](https://github.com/emmandesu/Miruro-Android/issues/20)"
+}
