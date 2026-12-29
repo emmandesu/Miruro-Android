@@ -1,6 +1,10 @@
 # Release history
 
-For complete notes and APK assets, see [GitHub Releases](https://github.com/emmandesu/Miruro/releases).
+For complete notes and APK assets, see [GitHub Releases](https://github.com/emmandesu/Miruro-Android/releases).
+
+## [Android 1.0.51](https://github.com/emmandesu/Miruro-Android/releases/tag/v1.0.51)
+
+Leaving fullscreen with Back or the player button restores the previous brightness, including automatic brightness when enabled. The slider resets for the next fullscreen session. [Issue #20](https://github.com/emmandesu/Miruro-Android/issues/20)
 
 ## Recovery and notification fixes in 1.0.20
 
