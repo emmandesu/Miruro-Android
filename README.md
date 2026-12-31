@@ -35,6 +35,13 @@
 > The Miruro website changes often, so app updates may arrive close together. I aim to fix compatibility issues quickly and support new site features as they roll out. See the [release notes](https://github.com/emmandesu/Miruro-Android/releases) for what changed in each version.
 
 
+## What’s new in [Android 1.0.53](https://github.com/emmandesu/Miruro-Android/releases/tag/v1.0.53)
+
+- Miruro can show the first usable screen while artwork farther down the page loads. On unmetered connections, it prepares nearby posters as you scroll. Battery Saver pauses this extra work.
+- Browsing uses fewer player checks. Miruro also reuses bundled scripts and runs IPv4 and IPv6 lookups in parallel with AdGuard or Cloudflare.
+- Back still closes menus and navigates through previous pages. When you reach the end, choose **Stay** or **Exit**.
+- Check **Client Settings → Support → Diagnostic logs → Startup performance** for startup and rendering times. Recording can stay off.
+
 ## Features
 
 <p align="center">
@@ -131,7 +138,7 @@ This repository distributes pre-signed APK releases and update metadata. Applica
 <details>
 <summary><strong>Verification and known testing limits</strong></summary>
 
-The [1.0.52 Android release](https://github.com/emmandesu/Miruro-Android/releases/tag/v1.0.52) targets **API 36 (Android 16)** and requires **Android 9** or later. Local tests cover the personalized AniList “Taking you back…” screen, cleaned return URLs, cancellation and safe navigation to Home. A live account sign-in on a phone remains unverified. The APK is signed with the original Miruro certificate.
+The [1.0.53 Android release](https://github.com/emmandesu/Miruro-Android/releases/tag/v1.0.53) targets **API 36 (Android 16)** and requires **Android 9** or later. Local tests cover the personalized AniList “Taking you back…” screen, cleaned return URLs, cancellation and safe navigation to Home. A live account sign-in on a phone remains unverified. The APK is signed with the original Miruro certificate.
 
 The community service could not be accessed from the build environment, so live account login, registration and commenting still need a phone check. The fullscreen brightness fix was confirmed on a device. Slider alignment and fade behavior across devices, actual PiP transitions, OEM permissions, Play/Pause delivery, audio interruptions, Android 16 edge-to-edge layout, Back gestures, keyboard behavior, tablet/foldable orientation locking, Android permission prompts, the save picker, video-player chooser, live custom-DNS transfers, background delivery and installation still require physical-device validation. This is not a claim that every provider or device has been tested.
 
