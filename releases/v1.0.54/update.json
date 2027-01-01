@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "packageName": "com.emflo.miruro",
+  "versionCode": 60,
+  "versionName": "1.0.54",
+  "minSdk": 28,
+  "size": 1052270,
+  "sha256": "50af07338248cd68873359dc2c5a0fb6efc47aace17bd694ebf5977fd1ab7a5f",
+  "apkUrl": "https://github.com/emmandesu/Miruro-Android/releases/download/v1.0.54/Miruro-1.0.54.apk",
+  "notes": "# Miruro Android 1.0.54\n\n## Icon themes\n\n- Open **Client Settings \u2192 Preferences \u2192 Icon theme** to preview Jiggicons in Outline, Solid, Duotone, Tonal or Glass. Miruro remains the default.\n- Your choice applies immediately to menus, player controls and supported website icons. Miruro remembers it the next time you open the app.\n\n## Fullscreen episode titles\n\n- Tap the video to see the current episode title with the player controls. The title stays available when the watch page redraws and moves below the toolbar on narrow screens.\n- If only the episode number is available, Miruro shows it until the title loads.\n\n## Notifications and player controls\n\n- Opening Notifications or another site dialog hides the Android player controls and floating Client Settings button. Closing the last panel restores the controls without interrupting playback.\n- The settings gear and close button now have space above the update card. Notification and update actions wrap on smaller screens."
+}

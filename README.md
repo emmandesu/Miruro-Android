@@ -35,12 +35,11 @@
 > The Miruro website changes often, so app updates may arrive close together. I aim to fix compatibility issues quickly and support new site features as they roll out. See the [release notes](https://github.com/emmandesu/Miruro-Android/releases) for what changed in each version.
 
 
-## What’s new in [Android 1.0.53](https://github.com/emmandesu/Miruro-Android/releases/tag/v1.0.53)
+## What’s new in [Android 1.0.54](https://github.com/emmandesu/Miruro-Android/releases/tag/v1.0.54)
 
-- Miruro can show the first usable screen while artwork farther down the page loads. On unmetered connections, it prepares nearby posters as you scroll. Battery Saver pauses this extra work.
-- Browsing uses fewer player checks. Miruro also reuses bundled scripts and runs IPv4 and IPv6 lookups in parallel with AdGuard or Cloudflare.
-- Back still closes menus and navigates through previous pages. When you reach the end, choose **Stay** or **Exit**.
-- Check **Client Settings → Support → Diagnostic logs → Startup performance** for startup and rendering times. Recording can stay off.
+- Choose a Jiggicons style in **Client Settings → Preferences → Icon theme**. Preview Outline, Solid, Duotone, Tonal and Glass, or keep the original Miruro icons.
+- Tap the video in fullscreen to see the current episode title. On narrow screens the title moves below the toolbar.
+- Opening Notifications or another site dialog hides player controls and the floating Client Settings button. The settings gear and close button now have their own space above the update card.
 
 ## Features
 
@@ -54,7 +53,8 @@
 A few more things that make everyday watching easier:
 
 - **Picture in picture.** Keep the current streaming video in a small Android window, with Play/Pause and a return to the existing player. Automatic entry while leaving during playback can be turned off.
-- **Compact episode label.** The episode number and title sit at the player’s top-left as small, shadowed text, including fullscreen, and fade with controls. Long titles shorten before the toolbar; fullscreen brightness has its own space below.
+- **Icon themes.** Your saved style applies to menus, Android player controls and supported website icons. Select Miruro to restore the originals.
+- **Compact episode label.** The title fades with player controls and stays available through fullscreen layout changes. If only a number is available, the label shows the episode number until the title loads.
 - **Player brightness.** A slim slider on the far left adjusts brightness only in fullscreen. Inline playback uses device brightness. Slide up or down, or tap the sun to reset the picture. It fades with controls and is disabled by touch lock.
 - **Playback-aware screen timeout.** The screen stays awake while a trusted video plays, including inline playback. Pausing, ending or backgrounding allows normal sleep.
 - **Community sign-in.** The comments panel can open The Anime Community’s login and registration windows. Community accounts are separate from AniList.
@@ -129,7 +129,7 @@ Popup and redirect protection reduces unwanted external windows. It does not gua
 
 - **Menu access:** open Miruro’s website menu, then select **Client Settings**. Use **Back to menu** to return to the drawer. Search the sheet for terms like “DNS” or “brightness,” or browse Preferences, Connection, Shortcuts and Support. A two-finger tap outside fullscreen reveals the backup menu button.
 - **Report an issue:** enable **Client Settings → Support → Diagnostics**, reproduce the problem, and export the log. Review it before attaching it to an [issue](https://github.com/emmandesu/Miruro-Android/issues).
-- **Licenses and credits:** **Client Settings → Support → Licenses & credits** includes the bundled AndroidX libraries, Chromium boundary interfaces and Karla font, with offline license texts and acknowledgements.
+- **Licenses and credits:** **Client Settings → Support → Licenses & credits** includes the bundled AndroidX libraries, Chromium boundary interfaces, Jiggicons artwork and Karla font, with offline license texts and acknowledgements.
 - **Release history:** read [what changed](docs/release-history.md) or browse [GitHub Releases](https://github.com/emmandesu/Miruro-Android/releases).
 - **For the maintainer:** [publishing signed releases](docs/publishing.md).
 
@@ -138,7 +138,7 @@ This repository distributes pre-signed APK releases and update metadata. Applica
 <details>
 <summary><strong>Verification and known testing limits</strong></summary>
 
-The [1.0.53 Android release](https://github.com/emmandesu/Miruro-Android/releases/tag/v1.0.53) targets **API 36 (Android 16)** and requires **Android 9** or later. Local tests cover the personalized AniList “Taking you back…” screen, cleaned return URLs, cancellation and safe navigation to Home. A live account sign-in on a phone remains unverified. The APK is signed with the original Miruro certificate.
+The [1.0.54 Android release](https://github.com/emmandesu/Miruro-Android/releases/tag/v1.0.54) targets **API 36 (Android 16)** and requires **Android 9** or later. Local tests cover the personalized AniList “Taking you back…” screen, cleaned return URLs, cancellation and safe navigation to Home. A live account sign-in on a phone remains unverified. The APK is signed with the original Miruro certificate.
 
 The community service could not be accessed from the build environment, so live account login, registration and commenting still need a phone check. The fullscreen brightness fix was confirmed on a device. Slider alignment and fade behavior across devices, actual PiP transitions, OEM permissions, Play/Pause delivery, audio interruptions, Android 16 edge-to-edge layout, Back gestures, keyboard behavior, tablet/foldable orientation locking, Android permission prompts, the save picker, video-player chooser, live custom-DNS transfers, background delivery and installation still require physical-device validation. This is not a claim that every provider or device has been tested.
 
