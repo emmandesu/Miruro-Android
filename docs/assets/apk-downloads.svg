@@ -20,14 +20,14 @@
   <path class="grid" d="M72 201.3H642"/><text class="axis" x="62" y="206.3" text-anchor="end">200</text>
   <path class="grid" d="M72 148.7H642"/><text class="axis" x="62" y="153.7" text-anchor="end">400</text>
   <path class="grid" d="M72 96.0H642"/><text class="axis" x="62" y="101.0" text-anchor="end">600</text>
-  <path class="grid" d="M72.0 96V254"/><text class="axis" x="72.0" y="279" text-anchor="middle">Oct 28</text>
-  <path class="grid" d="M214.5 96V254"/><text class="axis" x="214.5" y="279" text-anchor="middle">Nov 13</text>
-  <path class="grid" d="M357.0 96V254"/><text class="axis" x="357.0" y="279" text-anchor="middle">Nov 29</text>
-  <path class="grid" d="M499.5 96V254"/><text class="axis" x="499.5" y="279" text-anchor="middle">Dec 15</text>
-  <path class="grid" d="M642.0 96V254"/><text class="axis" x="642.0" y="279" text-anchor="middle">Dec 31</text>
-  <path d="M72.0 244.3L80.9 239.8L89.8 226.6L116.5 224.0L125.4 220.6L143.3 215.8L152.2 209.8L178.9 196.9L330.3 188.7L339.2 186.8L357.0 185.3L365.9 182.6L383.7 177.1L392.6 173.7L401.5 170.8L410.4 164.7L481.7 163.4L490.6 153.1L597.5 148.4L624.2 143.9L642.0 142.1V254H72.0Z" fill="url(#area)"/>
-  <path d="M72.0 244.3L80.9 239.8L89.8 226.6L116.5 224.0L125.4 220.6L143.3 215.8L152.2 209.8L178.9 196.9L330.3 188.7L339.2 186.8L357.0 185.3L365.9 182.6L383.7 177.1L392.6 173.7L401.5 170.8L410.4 164.7L481.7 163.4L490.6 153.1L597.5 148.4L624.2 143.9L642.0 142.1" fill="none" stroke="#51e0ba" stroke-width="7" opacity=".13"/>
-  <path d="M72.0 244.3L80.9 239.8L89.8 226.6L116.5 224.0L125.4 220.6L143.3 215.8L152.2 209.8L178.9 196.9L330.3 188.7L339.2 186.8L357.0 185.3L365.9 182.6L383.7 177.1L392.6 173.7L401.5 170.8L410.4 164.7L481.7 163.4L490.6 153.1L597.5 148.4L624.2 143.9L642.0 142.1" fill="none" stroke="#51e0ba" stroke-width="2.75" stroke-linejoin="round" stroke-linecap="round"/>
+  <path class="grid" d="M72.0 96V254"/><text class="axis" x="72.0" y="279" text-anchor="middle">Oct 26</text>
+  <path class="grid" d="M212.3 96V254"/><text class="axis" x="212.3" y="279" text-anchor="middle">Nov 26</text>
+  <path class="grid" d="M361.4 96V254"/><text class="axis" x="361.4" y="279" text-anchor="middle">Nov 26</text>
+  <path class="grid" d="M501.7 96V254"/><text class="axis" x="501.7" y="279" text-anchor="middle">Dec 26</text>
+  <path class="grid" d="M642.0 96V254"/><text class="axis" x="642.0" y="279" text-anchor="middle">Jan 27</text>
+  <path d="M72.0 244.3L80.8 239.8L89.5 226.6L115.8 224.0L124.6 220.6L142.2 215.8L150.9 209.8L177.2 196.9L326.3 188.7L335.1 186.8L352.6 185.3L361.4 182.6L378.9 177.1L387.7 173.7L396.5 170.8L405.2 164.7L475.4 163.4L484.2 153.1L589.4 148.4L615.7 143.9L633.2 142.1L642.0 142.1V254H72.0Z" fill="url(#area)"/>
+  <path d="M72.0 244.3L80.8 239.8L89.5 226.6L115.8 224.0L124.6 220.6L142.2 215.8L150.9 209.8L177.2 196.9L326.3 188.7L335.1 186.8L352.6 185.3L361.4 182.6L378.9 177.1L387.7 173.7L396.5 170.8L405.2 164.7L475.4 163.4L484.2 153.1L589.4 148.4L615.7 143.9L633.2 142.1L642.0 142.1" fill="none" stroke="#51e0ba" stroke-width="7" opacity=".13"/>
+  <path d="M72.0 244.3L80.8 239.8L89.5 226.6L115.8 224.0L124.6 220.6L142.2 215.8L150.9 209.8L177.2 196.9L326.3 188.7L335.1 186.8L352.6 185.3L361.4 182.6L378.9 177.1L387.7 173.7L396.5 170.8L405.2 164.7L475.4 163.4L484.2 153.1L589.4 148.4L615.7 143.9L633.2 142.1L642.0 142.1" fill="none" stroke="#51e0ba" stroke-width="2.75" stroke-linejoin="round" stroke-linecap="round"/>
   <circle cx="642.0" cy="142.1" r="4.5" fill="#a3f5df" stroke="#1b2a27" stroke-width="1.5"/>
   <text class="axis" x="357" y="306" text-anchor="middle">Release date</text>
 </svg>
