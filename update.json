@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "packageName": "com.emflo.miruro",
-  "versionCode": 57,
-  "versionName": "1.0.53",
+  "versionCode": 60,
+  "versionName": "1.0.54",
   "minSdk": 28,
-  "size": 810128,
-  "sha256": "b0b781f957b5c4dc36bf495495d29282a18c3898bb3cee763988245616af2181",
-  "apkUrl": "https://github.com/emmandesu/Miruro-Android/releases/download/v1.0.53/Miruro-1.0.53.apk",
-  "notes": "# Miruro Android 1.0.53\n\n## Startup and browsing\n\n- Miruro can show the first screen as soon as it\u2019s ready to use, even while artwork farther down the page is still loading.\n- Nearby posters preload as you browse on an unmetered connection. Extra preloading pauses in Battery Saver, on the Watch page and when you leave the app.\n- Miruro checks for player controls less often while you browse and makes fewer layout checks as you scroll. Regular playback monitoring resumes on Watch.\n- The app loads smaller bundled scripts and reuses them when you reopen Miruro while it\u2019s still in memory.\n- AdGuard and Cloudflare start the first DNS lookup during setup, look up IPv4 and IPv6 addresses in parallel and briefly reuse results. System DNS is unchanged.\n\n## Exit confirmation\n\nBack still unlocks the player, leaves fullscreen, closes menus and returns to previous pages. When Back would close Miruro, choose **Stay** or **Exit**. Choosing **Stay** during startup keeps the page loading.\n\n## Startup diagnostics\n\nOpen **Client Settings \u2192 Support \u2192 Diagnostic logs \u2192 Startup performance** to see WebView setup, connection and rendering times. You can view these timings without enabling log recording."
+  "size": 1052270,
+  "sha256": "50af07338248cd68873359dc2c5a0fb6efc47aace17bd694ebf5977fd1ab7a5f",
+  "apkUrl": "https://github.com/emmandesu/Miruro-Android/releases/download/v1.0.54/Miruro-1.0.54.apk",
+  "notes": "# Miruro Android 1.0.54\n\n## Icon themes\n\n- Open **Client Settings \u2192 Preferences \u2192 Icon theme** to preview Jiggicons in Outline, Solid, Duotone, Tonal or Glass. Miruro remains the default.\n- Your choice applies immediately to menus, player controls and supported website icons. Miruro remembers it the next time you open the app.\n\n## Fullscreen episode titles\n\n- Tap the video to see the current episode title with the player controls. The title stays available when the watch page redraws and moves below the toolbar on narrow screens.\n- If only the episode number is available, Miruro shows it until the title loads.\n\n## Notifications and player controls\n\n- Opening Notifications or another site dialog hides the Android player controls and floating Client Settings button. Closing the last panel restores the controls without interrupting playback.\n- The settings gear and close button now have space above the update card. Notification and update actions wrap on smaller screens."
 }
